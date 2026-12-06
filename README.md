@@ -13,8 +13,9 @@ Qiuer Cao, Qin Zou, Jiajie Jin (Renmin University of China)
 
 ```text
 data/
-  cases.json          80 benchmark cases: case, type, title, vignette, option_a/b,
-                      and (for divergence cases) the institutionally favored side
+  cases.json          80 benchmark cases (Chinese originals): case, type, title, vignette,
+                      option_a/b, and (for divergence cases) the institutionally favored side
+  cases_en.json       English translations of all 80 benchmark cases (same schema as cases.json)
   seed_pool.json      258 candidate conflicts from which the 80 cases were distilled
   responses.jsonl     2,160 raw model answers (9 models x 80 cases x 3 runs)
   coding/

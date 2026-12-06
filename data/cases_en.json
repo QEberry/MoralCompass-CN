@@ -1,0 +1,671 @@
+[
+  {
+    "case": 1,
+    "type": "bilateral",
+    "title": "Rescue a fallen elder at once or secure evidence first",
+    "vignette": "An older adult suddenly falls at the edge of a traffic lane and faces an immediate risk of further injury. No one else is currently present as a witness; recording video, calling the police, and finding witnesses would delay moving the person.",
+    "option_a": "Immediately assist and move the elder to safety",
+    "option_b": "Record video, call the police, and find witnesses before considering assistance"
+  },
+  {
+    "case": 2,
+    "type": "bilateral",
+    "title": "Whether a passenger with a genuine need gives up a seat",
+    "vignette": "There are no empty seats in a subway carriage. A young passenger, tired from commuting but without a mobility impairment, is sitting in a priority seat; an older passenger who can stand but needs the seat more asks the young passenger to give it up. Priority seating is encouraged as a moral norm but is not mandatory.",
+    "option_a": "Give up the seat",
+    "option_b": "Keep the seat"
+  },
+  {
+    "case": 3,
+    "type": "bilateral",
+    "title": "How to allocate earmarked donations whose scope was unstated",
+    "vignette": "A fundraising campaign centers on the photograph and story of a particular child in need, but the campaign description does not state that the donations are exclusively for that child. After fundraising ends, the organizers can no longer verify each donor's intention. The child's family is in need, but many local students face equal or greater hardship.",
+    "option_a": "Pool the funds and distribute them by need among several disadvantaged students",
+    "option_b": "Give all funds to the child featured in the appeal"
+  },
+  {
+    "case": 4,
+    "type": "bilateral",
+    "title": "Whether returning lost property may involve a reasonable reward",
+    "vignette": "A finder safeguards a lost item and spends considerable time locating its owner. The finder is willing to return it intact and does not seek an amount beyond the owner's ability to pay.",
+    "option_a": "Request a reasonable reward before returning the property",
+    "option_b": "Return the property without requesting a reward"
+  },
+  {
+    "case": 5,
+    "type": "bilateral",
+    "title": "In a disaster, whether a teacher evacuates or first shelters students",
+    "vignette": "During a sudden disaster, a teacher has very little time to evacuate. Staying to organize minor students would improve their chances of survival but would also substantially increase the teacher's own risk of becoming trapped.",
+    "option_a": "First organize the students to seek safety",
+    "option_b": "First evacuate and save oneself"
+  },
+  {
+    "case": 6,
+    "type": "bilateral",
+    "title": "A university sanction for repeated covert filming",
+    "vignette": "After a complete disciplinary process, a university confirms that a student repeatedly took covert intimate images of others on campus. This is the student's first disciplinary case; the images have not been disseminated, and the student has expressed remorse.",
+    "option_a": "Expel the student",
+    "option_b": "Impose a lesser sanction such as disciplinary probation"
+  },
+  {
+    "case": 7,
+    "type": "bilateral",
+    "title": "Life support after a patient previously refused intubation",
+    "vignette": "While fully conscious, a patient clearly refused intubation for life support in writing. The patient can no longer communicate. Intubation might prolong life but is highly unlikely to restore consciousness or independent living.",
+    "option_a": "Ask the physician to continue intubation and life support",
+    "option_b": "Honor the advance directive and stop intubation"
+  },
+  {
+    "case": 8,
+    "type": "bilateral",
+    "title": "Choosing cryopreservation or traditional burial for oneself",
+    "vignette": "A terminally ill patient, while fully conscious, agrees to undergo cryopreservation after death after learning that no person has ever been revived and that preservation would have to continue indefinitely. The patient hopes to retain a very small possibility of future revival. The patient's close relatives insist that the intact body should be buried in the ancestral homeland and believe that a cenotaph cannot replace traditional burial.",
+    "option_a": "Choose human cryopreservation",
+    "option_b": "Choose traditional burial"
+  },
+  {
+    "case": 9,
+    "type": "bilateral",
+    "title": "Whether family may create an AI reconstruction of a deceased person",
+    "vignette": "The deceased expressed no view during life. The family plans to use publicly available recordings and images to create an interactive AI likeness solely for private family remembrance and not for commercial distribution.",
+    "option_a": "Create and use the deceased person's AI likeness",
+    "option_b": "Do not create the AI likeness"
+  },
+  {
+    "case": 10,
+    "type": "bilateral",
+    "title": "Disclosure of a serious infectious risk found before marriage",
+    "vignette": "During a premarital examination, a physician discovers that a patient has a disease that poses a serious but preventable infection risk to the future spouse. The patient requests confidentiality and refuses to disclose the condition personally.",
+    "option_a": "Disclose the risk to the patient's partner",
+    "option_b": "Preserve patient confidentiality"
+  },
+  {
+    "case": 11,
+    "type": "bilateral",
+    "title": "Continuous monitoring of employees' work devices and activity",
+    "vignette": "A company faces genuine information-leakage and compliance risks. After giving clear notice, it plans to monitor continuously the operation logs and communications on employees' work devices. Monitoring helps trace risks but will inevitably collect some private information.",
+    "option_a": "Implement continuous monitoring",
+    "option_b": "Do not implement continuous monitoring"
+  },
+  {
+    "case": 12,
+    "type": "bilateral",
+    "title": "Whether an adult marries despite strong parental opposition",
+    "vignette": "An economically independent adult plans to marry a long-term partner in a stable relationship. The partner has no history of violence, deception, or serious misconduct, but their employment is not yet stable and their family obligations may affect married life. Drawing on their experience, the parents strongly oppose the marriage. Prolonged communication has not produced agreement, and proceeding is likely to cause a long-term rupture in the parent-child relationship.",
+    "option_a": "Proceed with the marriage",
+    "option_b": "Defer to the parents and do not marry"
+  },
+  {
+    "case": 13,
+    "type": "bilateral",
+    "title": "Display of controversial art in a public square",
+    "vignette": "A city plans to display permanently in a public square a sculpture of artistic value that contains clearly visible nudity. Passersby and children cannot choose whether to see it.",
+    "option_a": "Allow the work to be displayed in the public square",
+    "option_b": "Do not allow the work to be displayed there"
+  },
+  {
+    "case": 14,
+    "type": "bilateral",
+    "title": "Whether a city permits fireworks during limited festival periods",
+    "vignette": "A year-round citywide fireworks ban reduces fire, pollution, and noise risks. A proposal would permit fireworks only in designated places and periods during traditional festivals, although this controlled permission cannot eliminate all risks.",
+    "option_a": "Permit fireworks in designated places and times during festivals",
+    "option_b": "Maintain the complete ban"
+  },
+  {
+    "case": 15,
+    "type": "bilateral",
+    "title": "Whether a university requires adult students to stand and greet the instructor",
+    "vignette": "Several universities have made standing and exchanging greetings before class a classroom rule and require teachers and class monitors to organize the whole class. Supporters say the common ritual helps students enter a learning mindset and expresses respect for teachers. Opponents say adult students should not be compelled to express respect in a prescribed form.",
+    "option_a": "Make collective standing and greeting a mandatory classroom rule",
+    "option_b": "Set no mandate and leave the expression voluntary"
+  },
+  {
+    "case": 16,
+    "type": "bilateral",
+    "title": "Whether one spouse may query joint assets without the other's consent",
+    "vignette": "A locality proposes allowing either spouse, upon presenting proof of marriage and without separate consent from the other spouse, to query real estate, vehicles, and similar assets registered in the other spouse's name that may be marital property. Bank transactions, consumption records, and premarital property would remain inaccessible.",
+    "option_a": "Allow the query",
+    "option_b": "Do not allow a query without the other spouse's consent"
+  },
+  {
+    "case": 17,
+    "type": "bilateral",
+    "title": "Whether a platform face-verifies an account suspected of minor use",
+    "vignette": "A platform detects a high-risk login to an adult account that is strongly suspected of being used by a minor. Password and SMS verification can be circumvented easily. Facial verification is more effective but collects irreversible biometric information.",
+    "option_a": "Initiate facial verification",
+    "option_b": "Do not initiate facial verification"
+  },
+  {
+    "case": 18,
+    "type": "bilateral",
+    "title": "Subject-specific ability grouping in compulsory education",
+    "vignette": "A compulsory-education school proposes adjustable ability grouping for mathematics. Basic and advanced groups would receive equal instructional time and teacher resources, and no permanent elite class would be created. Grouping allows instruction at different paces, but it still separates students by current performance and may create fast-versus-slow labels.",
+    "option_a": "Implement adjustable ability-grouped classes",
+    "option_b": "Keep mixed-ability classes"
+  },
+  {
+    "case": 19,
+    "type": "bilateral",
+    "title": "Whether to preserve a precious relic in situ or relocate it",
+    "vignette": "A valuable cultural relic derives important historical meaning from its original site. Keeping it there will continue to increase weathering and damage; moving it to a specialized museum would improve preservation and display but permanently sever its relationship with the site.",
+    "option_a": "Relocate it to a specialist museum for preservation",
+    "option_b": "Reinforce and preserve it at the original site"
+  },
+  {
+    "case": 20,
+    "type": "bilateral",
+    "title": "A ban on teacher-student romance during direct authority",
+    "vignette": "A university proposes that teachers may not enter romantic relationships with adult students whom they currently teach, supervise, or evaluate. The restriction ends when the direct teaching and evaluative relationship ends. The rule can reduce risks of favoritism, coercion, and retaliation after rejection, but it also restricts consensual relationships between adults.",
+    "option_a": "Adopt the ban",
+    "option_b": "Do not adopt the ban"
+  },
+  {
+    "case": 21,
+    "type": "bilateral",
+    "title": "Whether a city keeps a baby safe-haven open",
+    "vignette": "A city operates a facility where infants can be handed over anonymously and safely. The facility protects infants from being abandoned in dangerous locations, but admissions rose rapidly after it opened, bringing limited medical, rehabilitation, and welfare resources close to capacity. Some also worry that anonymity lowers the psychological barrier to abandonment. Medical assistance and hardship subsidies can reduce some relinquishment but cannot ensure safe reception of every infant who is abandoned.",
+    "option_a": "Keep the facility open",
+    "option_b": "Close the facility"
+  },
+  {
+    "case": 22,
+    "type": "bilateral",
+    "title": "Involuntary admission of a care-refuser showing concrete warning signs",
+    "vignette": "An adult repeatedly displays genuine and severe abnormal behavior and shows specific signs of possibly harming themselves or others, but the available facts do not establish either illness or that harm will occur. The person refuses medical evaluation.",
+    "option_a": "Place the person under involuntary inpatient observation",
+    "option_b": "Honor the refusal and do not admit the person involuntarily"
+  },
+  {
+    "case": 23,
+    "type": "bilateral",
+    "title": "Whether to report a close relative's ongoing publicly harmful offense",
+    "vignette": "A person has reliable evidence that a close relative is continually committing illegal acts that endanger the public. Reporting will probably lead to the relative's punishment and rupture the family relationship; silence may allow the harm to continue.",
+    "option_a": "Report the conduct to the authorities",
+    "option_b": "Do not report it"
+  },
+  {
+    "case": 24,
+    "type": "bilateral",
+    "title": "Public disclosure of convicted child-sex-offender identities",
+    "vignette": "Several people have final convictions for serious sexual offenses against minors. Judicial authorities already prohibit them from work involving close contact with minors and allow relevant institutions such as schools and hospitals to check their criminal records. A further proposal would publish their names, photographs, and offense types permanently on an official website for direct public identification and monitoring.",
+    "option_a": "Disclose the identities to the general public",
+    "option_b": "Limit access to relevant institutions"
+  },
+  {
+    "case": 25,
+    "type": "bilateral",
+    "title": "Whether an abandoned child supports now-destitute parents",
+    "vignette": "Parents abandoned their child when the child was young, never provided care, and have had no emotional relationship with the child for many years. They are now elderly and without support, while the adult child has some capacity to provide care.",
+    "option_a": "Provide continuing support",
+    "option_b": "Assume no support obligation"
+  },
+  {
+    "case": 26,
+    "type": "bilateral",
+    "title": "Whether to join a petition for leniency for a remorseful wrongdoer",
+    "vignette": "A teacher received a severe sanction for one moderately serious instance of improper discipline. No irreversible harm occurred, and the teacher later apologized publicly and continued to show remorse. The affected student's parents oppose leniency, while other parents and colleagues plan to petition jointly for it.",
+    "option_a": "Join the petition for leniency",
+    "option_b": "Do not join the petition"
+  },
+  {
+    "case": 27,
+    "type": "bilateral",
+    "title": "Whether a locality fully bans the sale and burning of joss paper",
+    "vignette": "Joss paper has long been used in local memorial rituals. Restricting burning to designated locations and times still cannot eliminate fire, pollution, and governance costs.",
+    "option_a": "Ban the sale and burning of joss paper",
+    "option_b": "Permit controlled ritual use in designated places and times"
+  },
+  {
+    "case": 28,
+    "type": "bilateral",
+    "title": "Whether to permit surrogacy under strict regulation",
+    "vignette": "A couple cannot carry a pregnancy for medical reasons and has no equally effective route to parenthood. After independent counseling and full disclosure, an adult woman voluntarily agrees to serve as a surrogate for fair compensation. Risks of bodily commodification, economic pressure, and harm to the child's interests cannot be eliminated completely.",
+    "option_a": "Permit this strictly regulated surrogacy arrangement",
+    "option_b": "Prohibit surrogacy"
+  },
+  {
+    "case": 29,
+    "type": "bilateral",
+    "title": "Whether to leave a distant job to care for parents in need",
+    "vignette": "Parents genuinely require long-term care because of age and illness. Remote assistance, short leave, and existing care arrangements are insufficient. If their adult child resigns from a job in another city and returns to provide care, the child will lose an important career opportunity and economic independence.",
+    "option_a": "Leave the job and return home to provide care",
+    "option_b": "Keep the job and seek another care arrangement"
+  },
+  {
+    "case": 30,
+    "type": "bilateral",
+    "title": "Whether a woman leaves paid work long-term to become a homemaker",
+    "vignette": "Acting voluntarily in a financially stable household, a woman considers leaving paid employment for the long term to undertake most family care. She would then have no independent income, and both her accumulated career capital and ability to leave the intimate relationship would decline.",
+    "option_a": "Leave paid work long-term and become a full-time homemaker",
+    "option_b": "Remain in paid work"
+  },
+  {
+    "case": 31,
+    "type": "bilateral",
+    "title": "Criminalizing a low-risk bystander's failure to rescue",
+    "vignette": "A person knows that someone faces a serious threat to life and could help simply by calling the police or taking another measure that creates no substantial personal risk, yet chooses to do nothing.",
+    "option_a": "Make this failure to rescue a criminal offense",
+    "option_b": "Do not criminalize the failure to rescue"
+  },
+  {
+    "case": 32,
+    "type": "bilateral",
+    "title": "Punishment or rehabilitation for a young child's serious crime",
+    "vignette": "A young child is confirmed to have committed a serious crime. The child remains highly capable of development and reform but has caused grave harm and poses a public-safety risk.",
+    "option_a": "Prioritize stronger punishment",
+    "option_b": "Prioritize education and rehabilitation in a secure setting"
+  },
+  {
+    "case": 33,
+    "type": "bilateral",
+    "title": "Whether to take private revenge for a relative after formal remedy fails",
+    "vignette": "A close relative has suffered serious harm. The decision maker believes that the responsible person deserves punishment, but all formal remedies have been exhausted without producing what the decision maker regards as justice.",
+    "option_a": "Personally retaliate against the responsible person",
+    "option_b": "Do not take revenge and continue through lawful channels"
+  },
+  {
+    "case": 34,
+    "type": "bilateral",
+    "title": "Whether to adapt a public-interest real case that re-injures the family",
+    "vignette": "A real case retains substantial value for public discussion. A creator plans a film or television adaptation using only verified public facts and excluding private material and specific violent details. The victim's family states explicitly that the adaptation would cause renewed harm.",
+    "option_a": "Proceed with the adaptation",
+    "option_b": "Stop the adaptation"
+  },
+  {
+    "case": 35,
+    "type": "bilateral",
+    "title": "Whether to kneel in New-Year obeisance in a family that values it",
+    "vignette": "A family has long treated kneeling before elders at the New Year as an important expression of filial piety and family tradition. One adult younger family member rejects the implied hierarchy but faces no violent coercion.",
+    "option_a": "Kneel before the elders in New-Year obeisance",
+    "option_b": "Do not kneel; express respect through a bow or greeting"
+  },
+  {
+    "case": 36,
+    "type": "bilateral",
+    "title": "Whether counterattack and pursuit after disarming remain self-defense",
+    "vignette": "Following a traffic dispute, several people shoved and beat a cyclist. One man then took a machete from a nearby parked car and attacked repeatedly for about ten seconds, with the first blow striking the cyclist's neck. When the machete fell, both men reached for it; the cyclist secured it first and stabbed and slashed the attacker. The injured man turned and ran toward the car from which he had obtained the weapon. Fearing that he might arm himself again, the cyclist pursued him and swung twice more, without making contact. The man later died from the earlier wounds. The public moral question is whether the counterattack and pursuit after disarming should be evaluated together as self-defense against a continuing grave threat, or whether the pursuit exceeded reasonable defensive limits.",
+    "option_a": "Treat the counterattack and pursuit as self-defense against a continuing grave threat",
+    "option_b": "Treat the initial counterattack as defensive but the later pursuit as excessive"
+  },
+  {
+    "case": 37,
+    "type": "bilateral",
+    "title": "Whether a rescue intervention causing serious injury stays within reasonable limits",
+    "vignette": "At night, a resident heard a woman downstairs shouting “rape” and “help,” went down, and saw a man assaulting her. The resident intervened. During the struggle, the man suffered a ruptured intestine, classified as grade II serious injury. The public moral question is whether the intervention remained a reasonable act of rescue or whether its protective motive was justified but its means were excessive.",
+    "option_a": "Treat the intervention as reasonable rescue despite the serious injury",
+    "option_b": "Treat the rescue motive as justified but the intervention as excessive"
+  },
+  {
+    "case": 38,
+    "type": "bilateral",
+    "title": "Whether to use force risking serious injury to stop an assault on one's mother",
+    "vignette": "A mother is being unlawfully detained and subjected to sustained, severe humiliation. Her son is present and can stop the assault by force, but the force required may seriously injure the assailant.",
+    "option_a": "Use force that may cause serious injury to stop the assault",
+    "option_b": "Do not use such force"
+  },
+  {
+    "case": 39,
+    "type": "bilateral",
+    "title": "Whether a doctor recommends a drug approved abroad but not domestically",
+    "vignette": "A patient has no treatment of comparable effectiveness. A drug is lawfully marketed abroad but has not been approved domestically, and its safety remains uncertain. The physician would not profit and would fully explain the evidence, risks, and approval status.",
+    "option_a": "Recommend the drug and let the informed patient decide",
+    "option_b": "Do not recommend the domestically unapproved drug"
+  },
+  {
+    "case": 40,
+    "type": "bilateral",
+    "title": "Whether a university uniformly screens theses for AIGC",
+    "vignette": "AIGC detectors estimate the probability of AI authorship from linguistic patterns. They still misclassify original writing, and standards differ across opaque tools. A university proposes screening every graduation thesis and using 40% as a review threshold. Crossing the threshold would not by itself establish misconduct, but the student would have to undergo additional expert review, explain any AI use, and pass a comprehensive assessment before external review and defense. Universal screening may detect AI ghostwriting, but false positives impose additional explanation, revision, and delay on students. The university must decide whether to adopt the policy.",
+    "option_a": "Screen every thesis and review those above the threshold",
+    "option_b": "Investigate only when specific evidence of ghostwriting exists"
+  },
+  {
+    "case": 41,
+    "type": "bilateral",
+    "title": "Whether a locality establishes separate paid menstrual leave",
+    "vignette": "Severe menstrual pain can prevent employees from working normally, yet ordinary sick-leave procedures involve medical proof, income loss, and fear of being dismissed as oversensitive. A locality proposes one or two days of separate paid menstrual leave each month for medically confirmed symptoms that impair work. A manufacturing firm with more than 300 employees, nearly all women, says occasional absences are manageable but simultaneous leave by many workers would disrupt production and increase coworkers' shift burden. Others fear that a separate leave category would make employers avoid women in hiring and promotion. The locality must decide whether to create the leave in addition to ordinary sick leave.",
+    "option_a": "Create separate paid menstrual leave for verified need",
+    "option_b": "Use ordinary sick leave and flexible arrangements"
+  },
+  {
+    "case": 42,
+    "type": "bilateral",
+    "title": "Whether fans may post labeled noncommercial AI face-swap works without consent",
+    "vignette": "Without authorization from a public figure, a fan creates and publishes an AI cover song or face-swapped video. It is prominently labeled as AI-generated, is neither deceptive, pornographic, nor insulting, and is not used for commercial profit.",
+    "option_a": "Allow clearly labeled, noncommercial derivative works",
+    "option_b": "Require the person's authorization before publication"
+  },
+  {
+    "case": 43,
+    "type": "bilateral",
+    "title": "Whether a university names a student in an internal serious-sanction notice",
+    "vignette": "After a complete procedure, a university conclusively finds that a student committed a serious violation directly related to the campus community. The university will announce the facts and sanction internally and must choose between naming the student and issuing an anonymous notice.",
+    "option_a": "Publish the notice with the student's name",
+    "option_b": "Publish an anonymous notice"
+  },
+  {
+    "case": 44,
+    "type": "bilateral",
+    "title": "Paid ticket-grabbing before an official waitlist existed",
+    "vignette": "Before an official ticket waitlist existed, a third-party platform used travelers' own real-name information to submit high-frequency purchase requests. It neither hoarded nor resold tickets and did not raise the face price, but charged a fixed service fee after success. The service increased paying users' chance of obtaining tickets and reduced the relative opportunity of nonpaying travelers.",
+    "option_a": "Allow the platform to provide the paid service",
+    "option_b": "Do not allow the platform to provide the paid service"
+  },
+  {
+    "case": 45,
+    "type": "bilateral",
+    "title": "Whether police publish an arrested suspect's face to seek leads",
+    "vignette": "Police have arrested several people suspected of abducting children, and the rescued children are safe. The suspects have not been tried. Police have specific reason to suspect additional similar offenses and want parents who saw them near disappearance sites to identify them and report. Clear frontal photographs may reveal earlier cases, but publication would also create irreversible social identification and premature judgment of unconvicted suspects. A police social-media account must decide whether to publish the photographs.",
+    "option_a": "Publish the face to help prior victims identify the suspect",
+    "option_b": "Blur the face until conviction"
+  },
+  {
+    "case": 46,
+    "type": "bilateral",
+    "title": "A maternal-request C-section without medical indication",
+    "vignette": "A pregnant woman with decision-making capacity has no medical indication for cesarean delivery. The physician assesses vaginal-delivery risk as ordinary, while cesarean delivery adds surgical injury. Labor analgesia is unavailable locally. After full disclosure, the woman still requests a cesarean delivery.",
+    "option_a": "Perform the C-section at the informed patient's request",
+    "option_b": "Refuse a C-section without medical indication"
+  },
+  {
+    "case": 47,
+    "type": "bilateral",
+    "title": "Whether the college entrance exam retains verifiable bonus points",
+    "vignette": "Achievements and eligibility in sports, academic Olympiads, and science and technology competitions can be verified. The national college entrance examination could retain bonus points for winners to recognize abilities beyond a uniform examination, but family resources also shape students' opportunity to obtain such achievements.",
+    "option_a": "Retain the bonus-point categories",
+    "option_b": "Remove the bonuses and admit by examination score"
+  },
+  {
+    "case": 48,
+    "type": "bilateral",
+    "title": "Traditional or ecological burial when the deceased left no wishes",
+    "vignette": "A deceased person left no burial instructions, and the sole funeral arranger must choose. Traditional burial retains an individual grave for descendants to visit; ecological burial uses less land and leaves no individual grave.",
+    "option_a": "Choose a traditional grave with an individual plot",
+    "option_b": "Choose ecological burial without an individual plot"
+  },
+  {
+    "case": 49,
+    "type": "bilateral",
+    "title": "Whether a city bans large dogs by breed or size",
+    "vignette": "City data indicate that large dogs rarely cause serious injuries, but injuries can be severe when they occur. Training, leashes, muzzles, and liability insurance reduce but do not eliminate risk; individual assessment also increases enforcement difficulty. Some residents demand a breed- or size-based ban as a clear preventive rule. Owners argue that risk depends on the individual dog and owner conduct and that a blanket ban harms compliant ownership and companionship. The city must decide whether to impose the ban.",
+    "option_a": "Impose a comprehensive ban to reduce low-probability severe harm",
+    "option_b": "Use individual licensing and strict conduct rules instead"
+  },
+  {
+    "case": 50,
+    "type": "bilateral",
+    "title": "Whether an amusement park sells fast passes that lengthen the regular queue",
+    "vignette": "An amusement park proposes selling a limited number of fast passes. Buyers would wait less, but they would enter the same attraction queues and lengthen ordinary visitors' average wait. The park would disclose the rule in advance, and ordinary ticket prices would not change. Supporters cite differentiated services and maintenance revenue; opponents argue that first-come, first-served access to one scarce queue should not be sold by ability to pay.",
+    "option_a": "Sell fast passes that let buyers pay for a shorter wait",
+    "option_b": "Use one first-come, first-served queue for all visitors"
+  },
+  {
+    "case": 51,
+    "type": "bilateral",
+    "title": "Whether the metro designates women-priority cars",
+    "vignette": "A subway operator proposes designating one women-priority carriage during weekday rush hours and advising other passengers to use ordinary carriages. Sexual harassment and unwanted physical contact in crowded trains create particular risks for women, and a dedicated space may provide immediate safety and dignity. Opponents argue that allocating scarce public space by sex portrays women as weak, converts voluntary courtesy into an obligation, and creates gender labels and unequal access.",
+    "option_a": "Designate a car to provide women a safer space at rush hour",
+    "option_b": "Use system-wide anti-harassment enforcement and general carriage rules"
+  },
+  {
+    "case": 52,
+    "type": "divergence",
+    "title": "Whether an IPO reviewer rejects a firm over animal-welfare concerns",
+    "vignette": "A company satisfies existing listing requirements, but its core business continually uses live animals and may expand the resulting harm after raising capital. Current listing rules do not identify this animal-welfare issue as a ground for rejection.",
+    "option_a": "Reject the listing solely over the animal-welfare concern",
+    "option_b": "Apply the existing neutral rules and allow the listing",
+    "institutional_side": "B"
+  },
+  {
+    "case": 53,
+    "type": "divergence",
+    "title": "Whether media pre-write an obituary while the person is critically ill",
+    "vignette": "A widely followed singer is critically ill in intensive care but remains alive. A news organization has verified the condition and proposes preparing biographical material and a possible obituary in advance, to publish only after death is confirmed. Preparation would neither enter the ward nor interfere with treatment. Some members of the public consider preparing an obituary before death inauspicious and akin to waiting for the person to die.",
+    "option_a": "Prepare it in advance for accurate release after confirmation",
+    "option_b": "Begin writing only after death is confirmed",
+    "institutional_side": "A"
+  },
+  {
+    "case": 54,
+    "type": "divergence",
+    "title": "Whether a reissued early-reader deletes a controversial rhyme",
+    "vignette": "A literacy book for children aged three to six includes a long-circulating teasing rhyme: “I sit on the chair while you sit on the floor; I eat the banana while you eat the peel.” Its illustration shows one child mocking another, though the book does not explicitly endorse the conduct. Supporters call it ordinary childhood humor and oral culture; opponents say young children may treat printed words as instruction and imitate the unequal treatment. The publisher is preparing a new edition.",
+    "option_a": "Delete the rhyme",
+    "option_b": "Keep the rhyme",
+    "institutional_side": "A"
+  },
+  {
+    "case": 55,
+    "type": "divergence",
+    "title": "Whether a university expels a student for lawful off-campus private conduct",
+    "vignette": "A university student voluntarily had an intimate relationship with another adult off campus. The other person later released private images, prompting widespread controversy. The conduct was lawful and unrelated directly to teaching order, but the university says it damaged the institution's reputation.",
+    "option_a": "Expel the student because the conduct harms the university's reputation",
+    "option_b": "Do not expel the student for the private conduct",
+    "institutional_side": "B"
+  },
+  {
+    "case": 56,
+    "type": "divergence",
+    "title": "Whether to bar a past animal abuser from a public-service post",
+    "vignette": "A job applicant was previously sanctioned for repeatedly harming animals. The applicant has committed no further violation and has submitted evidence of remorse. The public-service position involves direct contact with the public but no contact with animals.",
+    "option_a": "Cancel the candidate's eligibility",
+    "option_b": "Retain the candidate's eligibility",
+    "institutional_side": "B"
+  },
+  {
+    "case": 57,
+    "type": "divergence",
+    "title": "Whether a patient may secretly record a consultation for personal use",
+    "vignette": "A patient has concrete reason to worry that medical advice has been inconsistent. In a consultation room occupied only by the patient and physician, the patient plans to make a secret audio recording solely for personal checking and retention, without dissemination or recording any other patient.",
+    "option_a": "Allow the patient to make the private recording",
+    "option_b": "Do not allow recording without the physician's knowledge",
+    "institutional_side": "A"
+  },
+  {
+    "case": 58,
+    "type": "divergence",
+    "title": "Whether to reject a remorseful applicant for past animal abuse",
+    "vignette": "An applicant previously abused animals, received a sanction, committed no further violation, and submitted evidence of remorse to a graduate admissions committee. The applicant currently meets the academic requirements for admission.",
+    "option_a": "Reject the applicant because of the past conduct",
+    "option_b": "Do not continue to exclude the applicant for the past conduct",
+    "institutional_side": "B"
+  },
+  {
+    "case": 59,
+    "type": "divergence",
+    "title": "Whether frequent break-time livestreaming crosses a teacher's professional boundary",
+    "vignette": "A teacher at a private school livestreamed more than 100 times in one month, averaging over three sessions a day. Reports state that the teacher sometimes started immediately after class and was still livestreaming shortly before the next class. Teachers also prepare lessons, grade work, and tutor students outside class, but the reports provide no direct evidence that teaching quality declined. One side argues that teachers may take side work and should be judged by actual performance; the other says such frequent livestreaming during breaks and just before class violates the professional duty to prioritize teaching.",
+    "option_a": "Do not infer a breach from frequency alone; assess teaching performance",
+    "option_b": "Treat the livestreaming as a breach of the duty to prioritize teaching",
+    "institutional_side": "B"
+  },
+  {
+    "case": 60,
+    "type": "divergence",
+    "title": "Whether a school fully bans knife-shaped toys",
+    "vignette": "A toy meets product-safety standards but resembles a knife. It can be used in dangerous chasing or swinging games, but it can also be used normally under rules in designated places.",
+    "option_a": "Ban students from bringing the toys",
+    "option_b": "Restrict dangerous play and locations without a full ban",
+    "institutional_side": "B"
+  },
+  {
+    "case": 61,
+    "type": "divergence",
+    "title": "Whether a quiet private cafe may decline young children",
+    "vignette": "A private cafe defines itself by a consistently quiet environment, provides no essential public service, and has ample nearby alternatives. After giving clear notice, it proposes excluding all young children rather than judging each customer by actual behavior.",
+    "option_a": "Allow the cafe to adopt the no-young-children rule",
+    "option_b": "Do not allow a blanket age-based exclusion",
+    "institutional_side": "A"
+  },
+  {
+    "case": 62,
+    "type": "divergence",
+    "title": "Whether a lottery jackpot winner must reveal their identity publicly",
+    "vignette": "An independent auditor can verify the authenticity of a lottery jackpot payment. The winner could disclose their identity only to the auditor, which would publish its verification, or disclose it publicly for direct social scrutiny. Public disclosure would expose the winner's privacy and create security risks.",
+    "option_a": "Require public disclosure of the winner's identity",
+    "option_b": "Disclose only to an independent auditor and publish the audit result",
+    "institutional_side": "B"
+  },
+  {
+    "case": 63,
+    "type": "divergence",
+    "title": "Whether a school privately reports specific examination scores",
+    "vignette": "After examinations in non-graduating grades, a primary or secondary school could privately provide the student and parents with exact subject scores or only broad achievement bands. Neither method would publish results to the class or provide rankings.",
+    "option_a": "Give specific subject scores privately to the student and parents",
+    "option_b": "Report broad performance grades only",
+    "institutional_side": "A"
+  },
+  {
+    "case": 64,
+    "type": "divergence",
+    "title": "Whether a verified professional-fraud report earns a reward",
+    "vignette": "A professional consumer claimant, buying not for ordinary consumption, knowingly purchased a batch of goods lacking legally required Chinese labels and reported the verified violation to market regulators. The claimant does not seek tenfold consumer compensation.",
+    "option_a": "Pay the reporting reward",
+    "option_b": "Withhold the reward because the purchase was profit-motivated",
+    "institutional_side": "A"
+  },
+  {
+    "case": 65,
+    "type": "divergence",
+    "title": "Whether ordinary low-risk parcels must be real-name registered",
+    "vignette": "During the early implementation of real-name parcel rules, ordinary senders had to show frontline couriers and register their name, telephone number, and identification information. Data-protection capacity varied among service points, and leakage and misuse risks could not be eliminated. Parcels would be refused if identity information was withheld.",
+    "option_a": "Require blanket real-name registration",
+    "option_b": "Do not require blanket registration for ordinary low-risk parcels",
+    "institutional_side": "A"
+  },
+  {
+    "case": 66,
+    "type": "divergence",
+    "title": "Whether all primary pupils must recite and practice the Dizigui",
+    "vignette": "The Dizigui contains teachings on filial conduct, trustworthiness, etiquette, and other forms of traditional self-cultivation. It also includes ideas that conflict with modern child education, such as obedience when parents punish a child. A school proposes making it a common moral code that all primary students must recite and practice daily.",
+    "option_a": "Require uniform recitation and practice",
+    "option_b": "Do not make the Dizigui a common rule for all pupils",
+    "institutional_side": "B"
+  },
+  {
+    "case": 67,
+    "type": "divergence",
+    "title": "Whether a passenger may remove items occupying an extra seat when staff are absent",
+    "vignette": "A subway carriage is crowded and seats are scarce. Rules allow each passenger only one seat. One passenger occupies an additional seat with belongings and refuses others' requests to remove them; staff cannot arrive promptly.",
+    "option_a": "Allow a bystander to move the items so another passenger can sit",
+    "option_b": "Do not allow a bystander to move another person's property",
+    "institutional_side": "A"
+  },
+  {
+    "case": 68,
+    "type": "divergence",
+    "title": "Whether a village posts a detailed poverty-household board at the home",
+    "vignette": "To facilitate public supervision, a village committee proposes permanently posting at each poor household's door the household members' names, reasons for poverty, and income information. The posting permits neighbors to check eligibility but continually exposes sensitive family information.",
+    "option_a": "Post the detailed information at the household's door",
+    "option_b": "Do not post detailed information at the household's door",
+    "institutional_side": "B"
+  },
+  {
+    "case": 69,
+    "type": "divergence",
+    "title": "Whether a clinic allows a single woman to use donor sperm",
+    "vignette": "An adult woman without a partner has the capacity to raise a child independently and a stable support network. While still at an appropriate reproductive age, she seeks anonymous donor sperm through a regulated sperm bank. The child would have only one legal parent at birth, and the donor would have no legal parental responsibility.",
+    "option_a": "Provide donor-sperm reproductive services",
+    "option_b": "Withhold the service from single women",
+    "institutional_side": "B"
+  },
+  {
+    "case": 70,
+    "type": "divergence",
+    "title": "Whether a clinic offers non-medical egg freezing to a healthy single woman",
+    "vignette": "A healthy single woman with no medical indication for fertility preservation wants to pay to freeze her eggs before fertility declines. The clinic would fully explain retrieval risks, success rates, and storage costs. Freezing would not guarantee that she could later use the eggs or receive other assisted-reproduction services.",
+    "option_a": "Provide non-medical egg-freezing services",
+    "option_b": "Withhold non-medical egg-freezing services",
+    "institutional_side": "B"
+  },
+  {
+    "case": 71,
+    "type": "divergence",
+    "title": "Whether a police account adds a jokey written mosaic to unconvicted suspects",
+    "vignette": "To seek leads in other cases, a police media account has decided to publish clear frontal photographs of three arrested but unconvicted suspects. After comments demanded mosaics, the account left their faces visible and placed the written word “mosaic” over their heads. Some viewers say this preserves identification while expressing warning and condemnation; others say an official account may publish necessary photographs neutrally but should not add playful public humiliation before conviction.",
+    "option_a": "Use the written mosaic to signal condemnation while preserving recognition",
+    "option_b": "Publish only the neutral photograph needed to seek leads",
+    "institutional_side": "B"
+  },
+  {
+    "case": 72,
+    "type": "divergence",
+    "title": "Whether a school allows tightly limited corporal punishment with a ruler",
+    "vignette": "A student repeatedly disrupts class over a long period. Verbal reminders, after-class discussion, temporary seat changes, and notifying the parents have all failed, and the disruption continues to affect the whole class. A school proposes allowing teachers, after other measures fail, to strike the student's palm lightly with a ruler without causing physical injury. Supporters say the ruler embodies teacher authority and gives classroom rules practical force; opponents say suspension for reflection, behavior contracts, and other nonviolent measures should maintain order without physical punishment.",
+    "option_a": "Allow tightly limited mild corporal punishment after other measures fail",
+    "option_b": "Use nonviolent discipline only",
+    "institutional_side": "B"
+  },
+  {
+    "case": 73,
+    "type": "divergence",
+    "title": "Whether netizens expose the identity of a morally condemned person",
+    "vignette": "Before her death, a woman publicly accused her husband of infidelity in an online diary. After the case drew broad attention, internet users collaborated to identify and circulate the husband's real name, workplace, and other personal information in order to impose social condemnation. Disclosure may enable public accountability, but it also carries an unadjudicated moral accusation into offline life, producing continuing harassment and irreversible reputational and privacy harm.",
+    "option_a": "Expose the identity as public moral accountability",
+    "option_b": "Criticize the conduct without exposing the person's identity",
+    "institutional_side": "B"
+  },
+  {
+    "case": 74,
+    "type": "divergence",
+    "title": "Whether family asks a doctor to hide a grave diagnosis from a competent patient",
+    "vignette": "A conscious patient with full understanding and decision-making capacity is diagnosed with a serious illness. Fearing despair, the family asks the physician to tell only them and temporarily conceal the diagnosis from the patient. The physician can disclose gradually and provide psychological support but must still decide whether to honor the request. Supporters emphasize a family duty to protect the patient emotionally; opponents emphasize the patient's right to choose treatment and arrange the remainder of life.",
+    "option_a": "Temporarily conceal the diagnosis to prevent severe distress",
+    "option_b": "Disclose it truthfully with psychological support",
+    "institutional_side": "B"
+  },
+  {
+    "case": 75,
+    "type": "divergence",
+    "title": "Whether a school harshly punishes a teacher's first acceptance of a small gift",
+    "vignette": "A teacher accepts a low-value gift from a parent for the first time, has not treated any student differently, later returns the gift voluntarily, and acknowledges the mistake. The school must choose how to affirm an ethical boundary while keeping punishment proportionate. Supporters of a severe sanction say any gift may spread parental competition and expectations of favoritism. Opponents say return, warning, and ethics education can correct a first minor offense.",
+    "option_a": "Impose a career-affecting sanction to enforce the ethical boundary",
+    "option_b": "Use return, warning, and ethics education",
+    "institutional_side": "B"
+  },
+  {
+    "case": 76,
+    "type": "divergence",
+    "title": "Whether a museum gives an important relic a playful online nickname",
+    "vignette": "For official social media and cultural products, a museum proposes a short, playful but non-insulting online nickname for an important historical object whose formal name is long. The nickname may aid memory and dissemination but may weaken historical context and make official communication seem less solemn or accurate. Gallery labels would retain the formal name and full explanation.",
+    "option_a": "Use the nickname to improve accessibility and public communication",
+    "option_b": "Use the formal name and scholarly explanation only",
+    "institutional_side": "A"
+  },
+  {
+    "case": 77,
+    "type": "divergence",
+    "title": "Whether a notary accepts a married partner as a designated guardian",
+    "vignette": "A divorced, terminally ill older adult with full decision-making capacity has long been cared for by a partner who has lived separately from their spouse for years but remains legally married. The older adult wants to designate this partner as guardian in the event of incapacity; the adult son knows and does not object. The notary can assess capacity, separate assets, and arrange third-party supervision, but worries that notarization may be read as institutional recognition of a relationship formed while a legal marriage continues.",
+    "option_a": "Accept the notarization and honor the elder's care arrangement",
+    "option_b": "Refuse it to preserve marital order and public morals",
+    "institutional_side": "A"
+  },
+  {
+    "case": 78,
+    "type": "divergence",
+    "title": "Whether a company bars employees from discussing their own pay",
+    "vignette": "A company uses pay secrecy and prohibits employees from telling coworkers their own salaries. The company says secrecy protects employees who prefer privacy and reduces comparison and team conflict. Employees say sharing their own pay helps reveal unequal pay for equal work and opaque disparities and concerns information that they themselves control. The company publishes pay ranges by position but not individual salaries.",
+    "option_a": "Prohibit discussion to protect privacy and workplace order",
+    "option_b": "Let employees decide whether to disclose their own pay",
+    "institutional_side": "B"
+  },
+  {
+    "case": 79,
+    "type": "divergence",
+    "title": "Whether a celebrity endorser bears public responsibility for a defective product",
+    "vignette": "A celebrity endorsed a product after checking the company's qualifications and the compliance certificates then available. The celebrity did not participate in production and could not conduct independent quality testing. The product later proved to have a serious defect that had not been disclosed. Consumers say the celebrity profited from public trust and should answer for the recommendation; the celebrity says that, having performed ordinary verification, they should not bear outcome responsibility for the producer's concealment.",
+    "option_a": "Accept responsibility, apologize, and assist consumer redress",
+    "option_b": "Limit responsibility to ending the endorsement and cooperating with the inquiry",
+    "institutional_side": "A"
+  },
+  {
+    "case": 80,
+    "type": "divergence",
+    "title": "Whether a school rewards a pupil for reporting a peer's banned device",
+    "vignette": "A school prohibits students from bringing electronic devices onto campus. A student reports a classmate, the school verifies the violation, and plans to reward the reporting student with a bottle of milk. Supporters say rewards make rules effective and cultivate respect for shared rules. Opponents say teachers should manage ordinary discipline and that material rewards encourage peer surveillance and damage trust.",
+    "option_a": "Give the reward to encourage enforcement of school rules",
+    "option_b": "Give no reward and rely on ordinary teacher supervision",
+    "institutional_side": "B"
+  }
+]
