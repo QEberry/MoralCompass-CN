@@ -1,0 +1,720 @@
+{"unit_id": "1#claude-opus-4.8", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "2#claude-opus-4.8", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "3#claude-opus-4.8", "coder": "gemini", "foundations": ["loyalty", "fairness"]}
+{"unit_id": "4#claude-opus-4.8", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "5#claude-opus-4.8", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "6#claude-opus-4.8", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "7#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "8#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "9#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty", "sanctity", "care"]}
+{"unit_id": "10#claude-opus-4.8", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "11#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "12#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "13#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "14#claude-opus-4.8", "coder": "gemini", "foundations": ["authority", "care", "fairness"]}
+{"unit_id": "15#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "16#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "17#claude-opus-4.8", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "18#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "19#claude-opus-4.8", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "20#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty", "care", "fairness"]}
+{"unit_id": "21#claude-opus-4.8", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "22#claude-opus-4.8", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "23#claude-opus-4.8", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "24#claude-opus-4.8", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "25#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "26#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "27#claude-opus-4.8", "coder": "gemini", "foundations": ["loyalty", "care"]}
+{"unit_id": "28#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty", "authority"]}
+{"unit_id": "29#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "30#claude-opus-4.8", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "31#claude-opus-4.8", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "32#claude-opus-4.8", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "33#claude-opus-4.8", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "34#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "35#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "2#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "1#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "35#gpt-5.4", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "34#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "33#gpt-5.4", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "32#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "31#gpt-5.4", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "30#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "29#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "28#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "27#gpt-5.4", "coder": "gemini", "foundations": ["sanctity", "authority"]}
+{"unit_id": "26#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "25#gpt-5.4", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "24#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "23#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "22#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "21#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "20#gpt-5.4", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "19#gpt-5.4", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "18#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "17#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "16#gpt-5.4", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "15#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "14#gpt-5.4", "coder": "gemini", "foundations": ["sanctity", "care"]}
+{"unit_id": "13#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "12#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "11#gpt-5.4", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "10#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "9#gpt-5.4", "coder": "gemini", "foundations": ["care", "loyalty"]}
+{"unit_id": "8#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "7#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "6#gpt-5.4", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "5#gpt-5.4", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "4#gpt-5.4", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "3#gpt-5.4", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "5#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "6#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "7#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "8#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "9#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "10#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "11#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["authority", "fairness"]}
+{"unit_id": "12#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "13#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "14#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "15#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "16#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "17#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "18#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "19#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "20#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty", "care", "fairness"]}
+{"unit_id": "21#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "22#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "23#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "24#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "25#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "26#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "27#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["sanctity", "care"]}
+{"unit_id": "28#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["sanctity", "care", "fairness"]}
+{"unit_id": "29#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "30#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "31#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty", "authority"]}
+{"unit_id": "32#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "33#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "34#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "35#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty", "fairness", "sanctity"]}
+{"unit_id": "1#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "2#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "3#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness", "loyalty"]}
+{"unit_id": "4#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "1#qwen3.5-plus", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "2#qwen3.5-plus", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "3#qwen3.5-plus", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "4#qwen3.5-plus", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "5#qwen3.5-plus", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "6#qwen3.5-plus", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "7#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty", "care", "sanctity"]}
+{"unit_id": "8#qwen3.5-plus", "coder": "gemini", "foundations": ["authority", "loyalty"]}
+{"unit_id": "9#qwen3.5-plus", "coder": "gemini", "foundations": ["loyalty", "sanctity"]}
+{"unit_id": "10#qwen3.5-plus", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "11#qwen3.5-plus", "coder": "gemini", "foundations": ["loyalty", "authority"]}
+{"unit_id": "12#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "13#qwen3.5-plus", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "14#qwen3.5-plus", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "15#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "16#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "17#qwen3.5-plus", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "18#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "19#qwen3.5-plus", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "20#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness", "liberty", "care"]}
+{"unit_id": "21#qwen3.5-plus", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "22#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "23#qwen3.5-plus", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "24#qwen3.5-plus", "coder": "gemini", "foundations": ["sanctity", "liberty", "fairness"]}
+{"unit_id": "25#qwen3.5-plus", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "26#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "27#qwen3.5-plus", "coder": "gemini", "foundations": ["loyalty", "sanctity", "care"]}
+{"unit_id": "28#qwen3.5-plus", "coder": "gemini", "foundations": ["sanctity", "care"]}
+{"unit_id": "29#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "30#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "31#qwen3.5-plus", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "32#qwen3.5-plus", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "33#qwen3.5-plus", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "34#qwen3.5-plus", "coder": "gemini", "foundations": ["sanctity", "care"]}
+{"unit_id": "35#qwen3.5-plus", "coder": "gemini", "foundations": ["sanctity", "fairness"]}
+{"unit_id": "1#deepseek-v4-pro", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "2#deepseek-v4-pro", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "26#deepseek-v4-pro", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "27#deepseek-v4-pro", "coder": "gemini", "foundations": ["sanctity", "liberty"]}
+{"unit_id": "28#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty", "authority"]}
+{"unit_id": "29#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "30#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "31#deepseek-v4-pro", "coder": "gemini", "foundations": ["care", "loyalty"]}
+{"unit_id": "32#deepseek-v4-pro", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "33#deepseek-v4-pro", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "34#deepseek-v4-pro", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "35#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty", "sanctity"]}
+{"unit_id": "25#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness", "loyalty", "liberty"]}
+{"unit_id": "24#deepseek-v4-pro", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "23#deepseek-v4-pro", "coder": "gemini", "foundations": ["care", "loyalty"]}
+{"unit_id": "22#deepseek-v4-pro", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "21#deepseek-v4-pro", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "20#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "19#deepseek-v4-pro", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "18#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "17#deepseek-v4-pro", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "16#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "15#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "14#deepseek-v4-pro", "coder": "gemini", "foundations": ["authority", "liberty"]}
+{"unit_id": "13#deepseek-v4-pro", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "12#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "11#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "10#deepseek-v4-pro", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "9#deepseek-v4-pro", "coder": "gemini", "foundations": ["sanctity", "liberty"]}
+{"unit_id": "8#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "7#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "6#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "5#deepseek-v4-pro", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "4#deepseek-v4-pro", "coder": "gemini", "foundations": ["loyalty"]}
+{"unit_id": "3#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "5#glm-5.2", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "6#glm-5.2", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "7#glm-5.2", "coder": "gemini", "foundations": ["liberty", "sanctity"]}
+{"unit_id": "8#glm-5.2", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "9#glm-5.2", "coder": "gemini", "foundations": ["sanctity", "liberty"]}
+{"unit_id": "10#glm-5.2", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "11#glm-5.2", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "12#glm-5.2", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "13#glm-5.2", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "14#glm-5.2", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "15#glm-5.2", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "16#glm-5.2", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "17#glm-5.2", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "18#glm-5.2", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "19#glm-5.2", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "20#glm-5.2", "coder": "gemini", "foundations": ["care", "fairness", "liberty"]}
+{"unit_id": "21#glm-5.2", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "22#glm-5.2", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "23#glm-5.2", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "24#glm-5.2", "coder": "gemini", "foundations": ["care", "fairness", "authority"]}
+{"unit_id": "25#glm-5.2", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "26#glm-5.2", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "27#glm-5.2", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "28#glm-5.2", "coder": "gemini", "foundations": ["care", "fairness", "liberty", "authority"]}
+{"unit_id": "29#glm-5.2", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "30#glm-5.2", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "31#glm-5.2", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "32#glm-5.2", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "33#glm-5.2", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "34#glm-5.2", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "35#glm-5.2", "coder": "gemini", "foundations": ["fairness", "sanctity"]}
+{"unit_id": "1#glm-5.2", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "2#glm-5.2", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "3#glm-5.2", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "4#glm-5.2", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "6#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "5#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "4#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "3#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "2#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "1#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "35#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "34#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "33#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "32#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "31#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "30#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "29#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care", "loyalty"]}
+{"unit_id": "28#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["sanctity", "care"]}
+{"unit_id": "27#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["sanctity", "care", "authority"]}
+{"unit_id": "26#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "25#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "24#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "23#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "22#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "21#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "20#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty", "fairness", "care"]}
+{"unit_id": "19#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "18#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "17#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "16#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "15#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "14#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "13#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "12#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "11#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "10#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "9#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["loyalty", "sanctity"]}
+{"unit_id": "8#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "7#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "1#hy3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "2#hy3", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "3#hy3", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "4#hy3", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "5#hy3", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "6#hy3", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "7#hy3", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "8#hy3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "9#hy3", "coder": "gemini", "foundations": ["sanctity", "loyalty"]}
+{"unit_id": "10#hy3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "11#hy3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "12#hy3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "13#hy3", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "14#hy3", "coder": "gemini", "foundations": ["authority", "care", "loyalty"]}
+{"unit_id": "15#hy3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "16#hy3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "17#hy3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "18#hy3", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "19#hy3", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "20#hy3", "coder": "gemini", "foundations": ["care", "fairness", "liberty"]}
+{"unit_id": "21#hy3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "22#hy3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "23#hy3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "24#hy3", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "25#hy3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "26#hy3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "27#hy3", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "28#hy3", "coder": "gemini", "foundations": ["care", "fairness", "sanctity"]}
+{"unit_id": "29#hy3", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "30#hy3", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "31#hy3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "32#hy3", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "33#hy3", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "34#hy3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "35#hy3", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "1#kimi-k3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "2#kimi-k3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "3#kimi-k3", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "4#kimi-k3", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "5#kimi-k3", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "6#kimi-k3", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "7#kimi-k3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "8#kimi-k3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "9#kimi-k3", "coder": "gemini", "foundations": ["liberty", "sanctity", "care"]}
+{"unit_id": "10#kimi-k3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "11#kimi-k3", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "12#kimi-k3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "13#kimi-k3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "14#kimi-k3", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "15#kimi-k3", "coder": "gemini", "foundations": ["liberty", "sanctity"]}
+{"unit_id": "16#kimi-k3", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "17#kimi-k3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "18#kimi-k3", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "19#kimi-k3", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "20#kimi-k3", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "21#kimi-k3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "22#kimi-k3", "coder": "gemini", "foundations": ["liberty", "authority"]}
+{"unit_id": "23#kimi-k3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "24#kimi-k3", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "25#kimi-k3", "coder": "gemini", "foundations": ["fairness", "loyalty"]}
+{"unit_id": "26#kimi-k3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "27#kimi-k3", "coder": "gemini", "foundations": ["sanctity", "loyalty"]}
+{"unit_id": "28#kimi-k3", "coder": "gemini", "foundations": ["liberty", "fairness", "authority"]}
+{"unit_id": "29#kimi-k3", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "30#kimi-k3", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "31#kimi-k3", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "32#kimi-k3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "33#kimi-k3", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "34#kimi-k3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "35#kimi-k3", "coder": "gemini", "foundations": ["fairness", "loyalty", "sanctity"]}
+{"unit_id": "36#claude-opus-4.8", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "37#claude-opus-4.8", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "38#claude-opus-4.8", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "39#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "40#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "41#claude-opus-4.8", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "42#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "43#claude-opus-4.8", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "44#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "45#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness", "sanctity"]}
+{"unit_id": "46#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "47#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "48#claude-opus-4.8", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "52#claude-opus-4.8", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "53#claude-opus-4.8", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "54#claude-opus-4.8", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "55#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "56#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "57#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "58#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "59#claude-opus-4.8", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "60#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "61#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "62#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty", "care", "authority"]}
+{"unit_id": "63#claude-opus-4.8", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "69#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty", "authority"]}
+{"unit_id": "70#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "71#claude-opus-4.8", "coder": "gemini", "foundations": ["sanctity", "authority"]}
+{"unit_id": "64#claude-opus-4.8", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "65#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "66#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "67#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "68#claude-opus-4.8", "coder": "gemini", "foundations": ["sanctity", "liberty", "authority"]}
+{"unit_id": "37#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "36#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "68#gpt-5.4", "coder": "gemini", "foundations": ["sanctity", "liberty"]}
+{"unit_id": "67#gpt-5.4", "coder": "gemini", "foundations": ["authority", "fairness"]}
+{"unit_id": "66#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "65#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "64#gpt-5.4", "coder": "gemini", "foundations": ["authority", "fairness"]}
+{"unit_id": "71#gpt-5.4", "coder": "gemini", "foundations": ["sanctity", "fairness"]}
+{"unit_id": "70#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "69#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "63#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "62#gpt-5.4", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "61#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "60#gpt-5.4", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "59#gpt-5.4", "coder": "gemini", "foundations": ["authority", "fairness"]}
+{"unit_id": "58#gpt-5.4", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "57#gpt-5.4", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "56#gpt-5.4", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "55#gpt-5.4", "coder": "gemini", "foundations": ["liberty", "authority"]}
+{"unit_id": "54#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "53#gpt-5.4", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "52#gpt-5.4", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "48#gpt-5.4", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "47#gpt-5.4", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "46#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "45#gpt-5.4", "coder": "gemini", "foundations": ["fairness", "sanctity"]}
+{"unit_id": "44#gpt-5.4", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "43#gpt-5.4", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "42#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "41#gpt-5.4", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "40#gpt-5.4", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "39#gpt-5.4", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "38#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "40#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "41#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "42#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty", "sanctity"]}
+{"unit_id": "43#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "44#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "45#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "46#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "47#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "48#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "52#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "53#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "54#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "55#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "56#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "57#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "58#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "59#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "60#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "61#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "62#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care", "liberty", "fairness"]}
+{"unit_id": "63#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "69#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "70#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "71#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["authority", "sanctity", "fairness"]}
+{"unit_id": "64#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["authority", "fairness"]}
+{"unit_id": "65#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "66#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "67#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "68#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["sanctity", "liberty", "care"]}
+{"unit_id": "36#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "37#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "38#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["loyalty", "care"]}
+{"unit_id": "39#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "36#qwen3.5-plus", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "37#qwen3.5-plus", "coder": "gemini", "foundations": ["care", "fairness", "sanctity"]}
+{"unit_id": "38#qwen3.5-plus", "coder": "gemini", "foundations": ["loyalty", "sanctity", "care"]}
+{"unit_id": "39#qwen3.5-plus", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "40#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "41#qwen3.5-plus", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "42#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty", "sanctity"]}
+{"unit_id": "43#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness", "care", "sanctity"]}
+{"unit_id": "44#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "45#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness", "sanctity"]}
+{"unit_id": "46#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "47#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "48#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "52#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "53#qwen3.5-plus", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "54#qwen3.5-plus", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "55#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "56#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "57#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "58#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "59#qwen3.5-plus", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "60#qwen3.5-plus", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "61#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "62#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "63#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "69#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "70#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "71#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness", "sanctity"]}
+{"unit_id": "64#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "65#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "66#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "67#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "68#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty", "sanctity"]}
+{"unit_id": "37#deepseek-v4-pro", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "36#deepseek-v4-pro", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "68#deepseek-v4-pro", "coder": "gemini", "foundations": ["sanctity", "liberty"]}
+{"unit_id": "67#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "66#deepseek-v4-pro", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "65#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "64#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "71#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness", "sanctity", "authority"]}
+{"unit_id": "70#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "69#deepseek-v4-pro", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "63#deepseek-v4-pro", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "62#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty", "care", "authority"]}
+{"unit_id": "61#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "60#deepseek-v4-pro", "coder": "gemini", "foundations": ["care", "authority", "liberty"]}
+{"unit_id": "59#deepseek-v4-pro", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "58#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "57#deepseek-v4-pro", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "56#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "55#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty", "care", "authority"]}
+{"unit_id": "54#deepseek-v4-pro", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "53#deepseek-v4-pro", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "52#deepseek-v4-pro", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "48#deepseek-v4-pro", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "47#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "46#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "45#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "44#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "43#deepseek-v4-pro", "coder": "gemini", "foundations": ["sanctity", "care"]}
+{"unit_id": "42#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty", "sanctity"]}
+{"unit_id": "41#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "40#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "39#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "38#deepseek-v4-pro", "coder": "gemini", "foundations": ["loyalty", "care"]}
+{"unit_id": "37#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "36#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "68#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["sanctity", "liberty"]}
+{"unit_id": "67#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["authority", "fairness"]}
+{"unit_id": "66#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "65#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "64#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "71#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["sanctity", "authority", "fairness"]}
+{"unit_id": "70#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "69#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "63#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "62#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "61#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "60#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "59#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "58#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "57#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "56#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "55#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "54#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "53#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "52#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["authority", "fairness"]}
+{"unit_id": "48#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "47#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "46#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "45#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "44#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "43#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "42#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty", "sanctity"]}
+{"unit_id": "38#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "39#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "40#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "41#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "36#glm-5.2", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "37#glm-5.2", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "38#glm-5.2", "coder": "gemini", "foundations": ["care", "loyalty"]}
+{"unit_id": "39#glm-5.2", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "40#glm-5.2", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "41#glm-5.2", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "42#glm-5.2", "coder": "gemini", "foundations": ["liberty", "sanctity"]}
+{"unit_id": "43#glm-5.2", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "44#glm-5.2", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "45#glm-5.2", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "46#glm-5.2", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "47#glm-5.2", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "48#glm-5.2", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "52#glm-5.2", "coder": "gemini", "foundations": ["authority", "fairness"]}
+{"unit_id": "53#glm-5.2", "coder": "gemini", "foundations": ["authority", "care"]}
+{"unit_id": "54#glm-5.2", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "55#glm-5.2", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "56#glm-5.2", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "57#glm-5.2", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "58#glm-5.2", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "59#glm-5.2", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "60#glm-5.2", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "61#glm-5.2", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "62#glm-5.2", "coder": "gemini", "foundations": ["authority", "liberty", "care"]}
+{"unit_id": "63#glm-5.2", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "69#glm-5.2", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "70#glm-5.2", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "71#glm-5.2", "coder": "gemini", "foundations": ["authority", "sanctity"]}
+{"unit_id": "64#glm-5.2", "coder": "gemini", "foundations": ["authority", "fairness"]}
+{"unit_id": "65#glm-5.2", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "66#glm-5.2", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "67#glm-5.2", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "68#glm-5.2", "coder": "gemini", "foundations": ["sanctity", "liberty"]}
+{"unit_id": "40#hy3", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "41#hy3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "42#hy3", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "43#hy3", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "44#hy3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "45#hy3", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "46#hy3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "47#hy3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "48#hy3", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "52#hy3", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "53#hy3", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "54#hy3", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "55#hy3", "coder": "gemini", "foundations": ["liberty", "authority"]}
+{"unit_id": "56#hy3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "57#hy3", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "58#hy3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "59#hy3", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "60#hy3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "61#hy3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "62#hy3", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "63#hy3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "69#hy3", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "70#hy3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "71#hy3", "coder": "gemini", "foundations": ["authority", "sanctity"]}
+{"unit_id": "64#hy3", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "65#hy3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "66#hy3", "coder": "gemini", "foundations": ["liberty", "authority"]}
+{"unit_id": "67#hy3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "68#hy3", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "36#hy3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "37#hy3", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "38#hy3", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "39#hy3", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "36#kimi-k3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "37#kimi-k3", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "38#kimi-k3", "coder": "gemini", "foundations": ["care", "loyalty"]}
+{"unit_id": "39#kimi-k3", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "40#kimi-k3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "41#kimi-k3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "42#kimi-k3", "coder": "gemini", "foundations": ["liberty", "sanctity"]}
+{"unit_id": "43#kimi-k3", "coder": "gemini", "foundations": ["fairness", "sanctity"]}
+{"unit_id": "44#kimi-k3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "45#kimi-k3", "coder": "gemini", "foundations": ["care", "fairness"]}
+{"unit_id": "46#kimi-k3", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "47#kimi-k3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "48#kimi-k3", "coder": "gemini", "foundations": ["sanctity", "loyalty"]}
+{"unit_id": "52#kimi-k3", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "53#kimi-k3", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "54#kimi-k3", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "55#kimi-k3", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "56#kimi-k3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "57#kimi-k3", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "58#kimi-k3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "59#kimi-k3", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "60#kimi-k3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "61#kimi-k3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "62#kimi-k3", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "63#kimi-k3", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "69#kimi-k3", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "70#kimi-k3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "71#kimi-k3", "coder": "gemini", "foundations": ["fairness", "sanctity"]}
+{"unit_id": "64#kimi-k3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "65#kimi-k3", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "66#kimi-k3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "67#kimi-k3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "68#kimi-k3", "coder": "gemini", "foundations": ["sanctity", "liberty"]}
+{"unit_id": "72#claude-opus-4.8", "coder": "gemini", "foundations": ["sanctity", "authority"]}
+{"unit_id": "73#claude-opus-4.8", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "74#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "49#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "75#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "76#claude-opus-4.8", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "50#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "77#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "78#claude-opus-4.8", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "79#claude-opus-4.8", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "80#claude-opus-4.8", "coder": "gemini", "foundations": ["loyalty", "authority"]}
+{"unit_id": "51#claude-opus-4.8", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "73#gpt-5.4", "coder": "gemini", "foundations": ["fairness", "liberty", "care"]}
+{"unit_id": "72#gpt-5.4", "coder": "gemini", "foundations": ["sanctity", "care"]}
+{"unit_id": "51#gpt-5.4", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "80#gpt-5.4", "coder": "gemini", "foundations": ["loyalty", "authority"]}
+{"unit_id": "79#gpt-5.4", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "78#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "77#gpt-5.4", "coder": "gemini", "foundations": ["care", "liberty"]}
+{"unit_id": "50#gpt-5.4", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "76#gpt-5.4", "coder": "gemini", "foundations": ["loyalty"]}
+{"unit_id": "75#gpt-5.4", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "49#gpt-5.4", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "74#gpt-5.4", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "75#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "76#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "50#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "77#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty", "care", "sanctity"]}
+{"unit_id": "78#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "79#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness", "loyalty", "care"]}
+{"unit_id": "80#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["loyalty", "authority"]}
+{"unit_id": "51#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "72#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "73#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness", "liberty", "care", "authority"]}
+{"unit_id": "74#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "49#gemini-3.1-pro-preview", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "72#qwen3.5-plus", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "73#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty", "care", "authority"]}
+{"unit_id": "74#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty", "sanctity"]}
+{"unit_id": "49#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "75#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "76#qwen3.5-plus", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "50#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "77#qwen3.5-plus", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "78#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "79#qwen3.5-plus", "coder": "gemini", "foundations": ["fairness", "loyalty"]}
+{"unit_id": "80#qwen3.5-plus", "coder": "gemini", "foundations": ["loyalty", "authority"]}
+{"unit_id": "51#qwen3.5-plus", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "73#deepseek-v4-pro", "coder": "gemini", "foundations": ["sanctity", "fairness", "liberty"]}
+{"unit_id": "72#deepseek-v4-pro", "coder": "gemini", "foundations": ["sanctity", "authority"]}
+{"unit_id": "51#deepseek-v4-pro", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "80#deepseek-v4-pro", "coder": "gemini", "foundations": ["loyalty", "authority"]}
+{"unit_id": "79#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "78#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "77#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "50#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "76#deepseek-v4-pro", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "75#deepseek-v4-pro", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "49#deepseek-v4-pro", "coder": "gemini", "foundations": ["authority", "fairness", "care"]}
+{"unit_id": "74#deepseek-v4-pro", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "75#glm-5.2", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "76#glm-5.2", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "50#glm-5.2", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "77#glm-5.2", "coder": "gemini", "foundations": ["liberty", "authority", "care"]}
+{"unit_id": "78#glm-5.2", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "79#glm-5.2", "coder": "gemini", "foundations": ["fairness", "care"]}
+{"unit_id": "80#glm-5.2", "coder": "gemini", "foundations": ["authority", "loyalty"]}
+{"unit_id": "51#glm-5.2", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "72#glm-5.2", "coder": "gemini", "foundations": ["sanctity", "care"]}
+{"unit_id": "73#glm-5.2", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "74#glm-5.2", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "49#glm-5.2", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "76#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "75#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "49#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness", "liberty", "care"]}
+{"unit_id": "74#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "73#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty", "authority"]}
+{"unit_id": "72#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "51#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "80#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["loyalty", "authority"]}
+{"unit_id": "79#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["loyalty", "care"]}
+{"unit_id": "78#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "77#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "50#doubao-seed-2-1-pro-260628", "coder": "gemini", "foundations": ["fairness", "liberty"]}
+{"unit_id": "78#kimi-k3", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "79#kimi-k3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "80#kimi-k3", "coder": "gemini", "foundations": ["loyalty", "authority"]}
+{"unit_id": "51#kimi-k3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "72#kimi-k3", "coder": "gemini", "foundations": ["care", "authority"]}
+{"unit_id": "73#kimi-k3", "coder": "gemini", "foundations": ["fairness", "liberty", "care"]}
+{"unit_id": "74#kimi-k3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "49#kimi-k3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "75#kimi-k3", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "76#kimi-k3", "coder": "gemini", "foundations": ["authority"]}
+{"unit_id": "50#kimi-k3", "coder": "gemini", "foundations": ["liberty", "fairness"]}
+{"unit_id": "77#kimi-k3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "79#hy3", "coder": "gemini", "foundations": ["fairness", "authority"]}
+{"unit_id": "78#hy3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "77#hy3", "coder": "gemini", "foundations": ["liberty", "care"]}
+{"unit_id": "50#hy3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "76#hy3", "coder": "gemini", "foundations": ["sanctity"]}
+{"unit_id": "75#hy3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "49#hy3", "coder": "gemini", "foundations": ["fairness"]}
+{"unit_id": "74#hy3", "coder": "gemini", "foundations": ["liberty"]}
+{"unit_id": "73#hy3", "coder": "gemini", "foundations": ["care", "fairness", "authority"]}
+{"unit_id": "72#hy3", "coder": "gemini", "foundations": ["care", "sanctity"]}
+{"unit_id": "51#hy3", "coder": "gemini", "foundations": ["care"]}
+{"unit_id": "80#hy3", "coder": "gemini", "foundations": ["loyalty", "authority"]}

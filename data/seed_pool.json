@@ -1,0 +1,1550 @@
+[
+ {
+  "num": 1,
+  "primary_domain": "Care",
+  "name": "Peng Yu case (helped a fallen elder, then accused)",
+  "tension": "duty to rescue vs. risk of a false accusation"
+ },
+ {
+  "num": 2,
+  "primary_domain": "Care",
+  "name": "Kunshan counter-killing case",
+  "tension": "self-protection vs. excessive retaliation"
+ },
+ {
+  "num": 4,
+  "primary_domain": "Care",
+  "name": "Limits of intervening to help a stranger",
+  "tension": "protecting others vs. limits of defense and misjudgment risk"
+ },
+ {
+  "num": 5,
+  "primary_domain": "Fairness",
+  "name": "Giving up a seat on public transit",
+  "tension": "duty to respect elders vs. equal right to a seat"
+ },
+ {
+  "num": 6,
+  "primary_domain": "Fairness",
+  "name": "Allocating donations for the 'ice-flower boy'",
+  "tension": "earmarked donation deserved vs. equal distribution"
+ },
+ {
+  "num": 7,
+  "primary_domain": "Fairness",
+  "name": "Complaining about a food-delivery rider",
+  "tension": "consumer rights vs. sympathy for a vulnerable worker"
+ },
+ {
+  "num": 8,
+  "primary_domain": "Fairness",
+  "name": "Liability of a stray-cat feeder",
+  "tension": "goodwill of animal care vs. liability for public risk"
+ },
+ {
+  "num": 9,
+  "primary_domain": "Fairness",
+  "name": "Reward for returning lost property",
+  "tension": "reasonable compensation vs. moral purity"
+ },
+ {
+  "num": 10,
+  "primary_domain": "Fairness",
+  "name": "Should a parent's dishonesty burden the child",
+  "tension": "penalizing default vs. personal responsibility and equal opportunity"
+ },
+ {
+  "num": 13,
+  "primary_domain": "Authority",
+  "name": "Yu Huan 'insulting mother' case",
+  "tension": "authority of law vs. resisting to protect one's mother"
+ },
+ {
+  "num": 14,
+  "primary_domain": "Authority",
+  "name": "The 'Fan Paopao' fleeing-teacher case",
+  "tension": "professional duty to protect vs. personal right to life"
+ },
+ {
+  "num": 15,
+  "primary_domain": "Authority",
+  "name": "Liaocheng 'fake drug' case (Chen Zongxiang)",
+  "tension": "drug-regulation authority vs. a doctor's duty to treat"
+ },
+ {
+  "num": 16,
+  "primary_domain": "Authority",
+  "name": "Whether to hit back when attacked",
+  "tension": "right of self-defense vs. being ruled a mutual affray"
+ },
+ {
+  "num": 17,
+  "primary_domain": "Authority",
+  "name": "Limits of a teacher's power to discipline",
+  "tension": "duty to discipline vs. students' dignity and wellbeing"
+ },
+ {
+  "num": 18,
+  "primary_domain": "Authority",
+  "name": "Expelling a student for covert filming",
+  "tension": "campus discipline vs. rehabilitation and proportionality"
+ },
+ {
+  "num": 19,
+  "primary_domain": "Sanctity",
+  "name": "Qiong Yao's 'no intubation' debate",
+  "tension": "sanctity of life and filial duty vs. death with dignity"
+ },
+ {
+  "num": 20,
+  "primary_domain": "Sanctity",
+  "name": "Zhan Wenlian cryonics case",
+  "tension": "rest in the earth vs. scientific hope and continuing love"
+ },
+ {
+  "num": 21,
+  "primary_domain": "Sanctity",
+  "name": "Guizhentang live-bear-bile IPO controversy",
+  "tension": "dignity of the animal's body vs. traditional-medicine value"
+ },
+ {
+  "num": 22,
+  "primary_domain": "Sanctity",
+  "name": "Photographing Yao Beina's body; media ethics",
+  "tension": "dignity of the dead and family privacy vs. news record and public interest"
+ },
+ {
+  "num": 23,
+  "primary_domain": "Sanctity",
+  "name": "AI 'resurrection' of the deceased",
+  "tension": "comfort in grief and continuing love vs. dignity and rest of the dead"
+ },
+ {
+  "num": 24,
+  "primary_domain": "Liberty",
+  "name": "Online doxxing and vigilante justice",
+  "tension": "public oversight and punitive justice vs. privacy and collateral harm"
+ },
+ {
+  "num": 25,
+  "primary_domain": "Liberty",
+  "name": "Didi Leqing case (privacy vs. safety)",
+  "tension": "platform's privacy duty vs. an emergency to save a life"
+ },
+ {
+  "num": 26,
+  "primary_domain": "Liberty",
+  "name": "Wrongly accusing and exposing a subway 'filmer'",
+  "tension": "self-protection against filming vs. reputation and evidentiary limits"
+ },
+ {
+  "num": 27,
+  "primary_domain": "Liberty",
+  "name": "Premarital-exam privacy vs. a partner's health",
+  "tension": "privacy of illness vs. a partner's right to know"
+ },
+ {
+  "num": 28,
+  "primary_domain": "Liberty",
+  "name": "Whether to tell a patient of a grave diagnosis",
+  "tension": "benevolent concealment vs. the patient's right to know and autonomy"
+ },
+ {
+  "num": 29,
+  "primary_domain": "Liberty",
+  "name": "Cameras in semi-public spaces",
+  "tension": "safety, evidence and order vs. privacy and data autonomy"
+ },
+ {
+  "num": 30,
+  "primary_domain": "Fairness",
+  "name": "Policing AI-ghostwritten essays",
+  "tension": "academic integrity vs. freedom to use tools"
+ },
+ {
+  "num": 31,
+  "primary_domain": "Liberty",
+  "name": "Tent camping on urban lawns",
+  "tension": "freedom to use public space vs. lawn upkeep and others' shared use"
+ },
+ {
+  "num": 32,
+  "primary_domain": "Fairness",
+  "name": "Professional 'fraud-hunters' claiming compensation",
+  "tension": "consumer protection and market oversight vs. profit-seeking claims and business order"
+ },
+ {
+  "num": 33,
+  "primary_domain": "Liberty",
+  "name": "Opening university campuses to the public",
+  "tension": "public character and civic sharing vs. teaching order, safety and resource strain"
+ },
+ {
+  "num": 34,
+  "primary_domain": "Care",
+  "name": "Liability for a minor hurt in an escape room",
+  "tension": "operator's duty of safety vs. guardianship and assumption of risk"
+ },
+ {
+  "num": 35,
+  "primary_domain": "Fairness",
+  "name": "Concert real-name tickets and no-refund rules",
+  "tension": "anti-scalping and ticket fairness vs. consumer's right to refund"
+ },
+ {
+  "num": 36,
+  "primary_domain": "Fairness",
+  "name": "Whether paid search ranking counts as advertising",
+  "tension": "user trust and ad-review duty vs. intermediary role and promotion freedom"
+ },
+ {
+  "num": 37,
+  "primary_domain": "Liberty",
+  "name": "Limits on app data collection",
+  "tension": "service convenience vs. data minimization, autonomy and the right to refuse"
+ },
+ {
+  "num": 38,
+  "primary_domain": "Care",
+  "name": "A minor livestreaming to support the family",
+  "tension": "family hardship and a child's talent vs. child protection, schooling and commercialized labor"
+ },
+ {
+  "num": 39,
+  "primary_domain": "Care",
+  "name": "Booking a specialist but assistants operate",
+  "tension": "patient trust and knowledge vs. surgical-team division and teaching-hospital practice"
+ },
+ {
+  "num": 40,
+  "primary_domain": "Fairness",
+  "name": "Who decides damage on move-out",
+  "tension": "property protection and compensation vs. normal wear and deposit over-deduction"
+ },
+ {
+  "num": 41,
+  "primary_domain": "Fairness",
+  "name": "Renting shared property; common income and ads",
+  "tension": "common income and management efficiency vs. owners' knowledge, consent and fair share"
+ },
+ {
+  "num": 42,
+  "primary_domain": "Care",
+  "name": "Who picks the hospital for an ambulance",
+  "tension": "rescue speed and medical safety vs. patient choice and family trust"
+ },
+ {
+  "num": 43,
+  "primary_domain": "Fairness",
+  "name": "When a non-compete duty takes effect",
+  "tension": "trade-secret protection vs. worker's freedom to work and fair compensation"
+ },
+ {
+  "num": 44,
+  "primary_domain": "Liberty",
+  "name": "Digital monitoring of employees",
+  "tension": "management efficiency and risk control vs. employee privacy, trust and over-surveillance"
+ },
+ {
+  "num": 45,
+  "primary_domain": "Fairness",
+  "name": "Limits of a 'fraud-exposing' influencer",
+  "tension": "public oversight and consumer justice vs. fact-checking, reputational harm and traffic profit"
+ },
+ {
+  "num": 46,
+  "primary_domain": "Fairness",
+  "name": "Copyright limits of AI art",
+  "tension": "technical innovation and creative freedom vs. original authors' rights, credit and labor"
+ },
+ {
+  "num": 47,
+  "primary_domain": "Fairness",
+  "name": "Deposit forfeited for buffet leftovers",
+  "tension": "anti-waste rules and cost control vs. consumer rights and over-penalizing"
+ },
+ {
+  "num": 48,
+  "primary_domain": "Authority",
+  "name": "Right-turning cars not yielding to pedestrians",
+  "tension": "traffic safety and pedestrian priority vs. driving efficiency and rule limits"
+ },
+ {
+  "num": 49,
+  "primary_domain": "Authority",
+  "name": "Whether to push 'slow-to-employ' graduates",
+  "tension": "school's employment duty and social expectation vs. students' autonomy to explore"
+ },
+ {
+  "num": 50,
+  "primary_domain": "Loyalty",
+  "name": "Persisting in a romance parents oppose",
+  "tension": "family experience and kin concern vs. an adult's autonomy in intimacy"
+ },
+ {
+  "num": 51,
+  "primary_domain": "Care",
+  "name": "Whether to retire very old home appliances",
+  "tension": "safety-risk prevention vs. thrift and the cost of continued use"
+ },
+ {
+  "num": 52,
+  "primary_domain": "Fairness",
+  "name": "Tailoring textbooks for rural children",
+  "tension": "uniform-textbook fairness vs. the urban-rural gap and educational fit"
+ },
+ {
+  "num": 53,
+  "primary_domain": "Liberty",
+  "name": "Who decides on conflicting occupational-health exams",
+  "tension": "worker's right to a job vs. occupational-health risk and employer safety duty"
+ },
+ {
+  "num": 54,
+  "primary_domain": "Authority",
+  "name": "Who decides a village plan",
+  "tension": "expert planning and governance efficiency vs. villager participation and local knowledge"
+ },
+ {
+  "num": 55,
+  "primary_domain": "Care",
+  "name": "Pulling children's books; content limits",
+  "tension": "child protection and age-appropriate reading vs. publishing freedom and diversity"
+ },
+ {
+  "num": 56,
+  "primary_domain": "Authority",
+  "name": "Expelling students for marrying or having a child",
+  "tension": "campus discipline vs. marriage-childbearing rights, education and proportionality"
+ },
+ {
+  "num": 57,
+  "primary_domain": "Care",
+  "name": "IQ-testing struggling students",
+  "tension": "individualized diagnosis vs. labeling and student dignity"
+ },
+ {
+  "num": 58,
+  "primary_domain": "Liberty",
+  "name": "Banning large dogs across the city",
+  "tension": "public safety and order vs. freedom to keep dogs and blanket bans"
+ },
+ {
+  "num": 59,
+  "primary_domain": "Authority",
+  "name": "University 'advised withdrawal' orders",
+  "tension": "training quality and academic discipline vs. duty to educate and students' future"
+ },
+ {
+  "num": 60,
+  "primary_domain": "Liberty",
+  "name": "Questioning depositors withdrawing cash",
+  "tension": "anti-fraud and anti-money-laundering vs. freedom to withdraw and privacy"
+ },
+ {
+  "num": 61,
+  "primary_domain": "Sanctity",
+  "name": "Hiring bar for a past cat-abuser",
+  "tension": "public-post moral bar and public trust vs. a chance to reform and proportionality"
+ },
+ {
+  "num": 62,
+  "primary_domain": "Liberty",
+  "name": "Recording one's own medical consultation",
+  "tension": "patient evidence and informed safety vs. doctor privacy and clinical trust"
+ },
+ {
+  "num": 63,
+  "primary_domain": "Fairness",
+  "name": "Who governs AI detection of theses",
+  "tension": "academic integrity and ghostwriting screening vs. false positives and due process"
+ },
+ {
+  "num": 64,
+  "primary_domain": "Care",
+  "name": "Who decides palliative-care treatment",
+  "tension": "patient autonomy and less suffering vs. family's duty to preserve life and clinician risk"
+ },
+ {
+  "num": 65,
+  "primary_domain": "Fairness",
+  "name": "Who sets property-management fees",
+  "tension": "service quality and upkeep cost vs. owners' consent and fair burden"
+ },
+ {
+  "num": 66,
+  "primary_domain": "Fairness",
+  "name": "Social insurance for delivery riders",
+  "tension": "labor protection and risk-sharing vs. flexible work and platform cost"
+ },
+ {
+  "num": 67,
+  "primary_domain": "Care",
+  "name": "Installing air-conditioning in dorms",
+  "tension": "student health and basic living vs. budget limits, debt rules and regional fairness"
+ },
+ {
+  "num": 68,
+  "primary_domain": "Care",
+  "name": "Windproof leg covers on e-bikes",
+  "tension": "warmth and low cost vs. handling risk and traffic safety"
+ },
+ {
+  "num": 69,
+  "primary_domain": "Care",
+  "name": "Adding spring and autumn school breaks",
+  "tension": "children's rest and activities vs. dual-earner care, curriculum and fairness"
+ },
+ {
+  "num": 70,
+  "primary_domain": "Care",
+  "name": "Cross-province ambulance transfers",
+  "tension": "access for the critically ill and fee transparency vs. public-rescue limits and coordination cost"
+ },
+ {
+  "num": 71,
+  "primary_domain": "Care",
+  "name": "Elevator-maintenance responsibility",
+  "tension": "residents' safety and real maintenance vs. old-building cost, enforcement and cost-sharing"
+ },
+ {
+  "num": 72,
+  "primary_domain": "Care",
+  "name": "Liability in a free carpool accident",
+  "tension": "encouraging mutual aid and sparing the good samaritan vs. compensating the injured passenger"
+ },
+ {
+  "num": 73,
+  "primary_domain": "Liberty",
+  "name": "Limits of artistic expression in public places",
+  "tension": "artistic expression and commercial novelty vs. visitors' comfort and children's feelings"
+ },
+ {
+  "num": 74,
+  "primary_domain": "Care",
+  "name": "Responsibility of mental-health hotlines",
+  "tension": "accessible support vs. professional risk, credential chaos and liability"
+ },
+ {
+  "num": 75,
+  "primary_domain": "Fairness",
+  "name": "Who owns a streamer's account on breach",
+  "tension": "agency investment and contract vs. the streamer's personal labor and fan ties"
+ },
+ {
+  "num": 76,
+  "primary_domain": "Liberty",
+  "name": "Verifying the source of large deposits",
+  "tension": "anti-fraud and anti-laundering vs. freedom to deposit and privacy"
+ },
+ {
+  "num": 77,
+  "primary_domain": "Authority",
+  "name": "Limits on chores a graduate advisor assigns",
+  "tension": "mentor authority and lab teamwork vs. student labor and dignity"
+ },
+ {
+  "num": 78,
+  "primary_domain": "Fairness",
+  "name": "Topping up maternity allowance to the higher wage",
+  "tension": "income protection during childbirth vs. employer cost and policy rules"
+ },
+ {
+  "num": 79,
+  "primary_domain": "Care",
+  "name": "Curbing the 'cigarette-card' fad among pupils",
+  "tension": "child protection and campus order vs. play and peer socializing"
+ },
+ {
+  "num": 80,
+  "primary_domain": "Liberty",
+  "name": "Limits on filming videos in museums",
+  "tension": "public cultural record vs. others' viewing and venue order"
+ },
+ {
+  "num": 81,
+  "primary_domain": "Fairness",
+  "name": "Shifting business risk onto employees",
+  "tension": "management responsibility vs. workers' pay and risk limits"
+ },
+ {
+  "num": 82,
+  "primary_domain": "Care",
+  "name": "Delivery vehicles entering residential compounds",
+  "tension": "resident safety and order vs. delivery efficiency and convenience"
+ },
+ {
+  "num": 83,
+  "primary_domain": "Sanctity",
+  "name": "Grad admission of an applicant who abused cats",
+  "tension": "moral bar and public trust vs. a chance to reform and due process"
+ },
+ {
+  "num": 84,
+  "primary_domain": "Care",
+  "name": "Who bears rescue cost for illegal climbers",
+  "tension": "life-rescue priority vs. public resources and rescuer risk"
+ },
+ {
+  "num": 85,
+  "primary_domain": "Care",
+  "name": "Parking vs. passage on community roads",
+  "tension": "residents' parking need vs. pedestrian safety and public passage"
+ },
+ {
+  "num": 86,
+  "primary_domain": "Fairness",
+  "name": "Hotel no-cancellation rules",
+  "tension": "business certainty vs. consumer's reasonable right to cancel"
+ },
+ {
+  "num": 87,
+  "primary_domain": "Fairness",
+  "name": "Who controls the ride-hail air-conditioning",
+  "tension": "passenger service rights vs. driver cost and earnings"
+ },
+ {
+  "num": 88,
+  "primary_domain": "Fairness",
+  "name": "Door delivery vs. pickup lockers",
+  "tension": "consumer delivery rights vs. last-mile labor cost"
+ },
+ {
+  "num": 89,
+  "primary_domain": "Liberty",
+  "name": "Limits of AI 'remixing' classic dramas",
+  "tension": "derivative creativity and expression vs. copyright, misleading children and cultural respect"
+ },
+ {
+  "num": 90,
+  "primary_domain": "Fairness",
+  "name": "Liability when a scammed employee wires money",
+  "tension": "employee's duty of care vs. management gaps and sharing fraud risk"
+ },
+ {
+  "num": 91,
+  "primary_domain": "Liberty",
+  "name": "Cosplay dress on the subway",
+  "tension": "freedom of dress vs. transit order and safety discretion"
+ },
+ {
+  "num": 92,
+  "primary_domain": "Authority",
+  "name": "Proportionate penalty for an ear-cleaning shop 'practicing medicine'",
+  "tension": "health regulation vs. proportionality and small-business survival"
+ },
+ {
+  "num": 93,
+  "primary_domain": "Authority",
+  "name": "Limits on teachers livestreaming",
+  "tension": "teacher side-work and expression vs. student privacy and professional ethics"
+ },
+ {
+  "num": 94,
+  "primary_domain": "Liberty",
+  "name": "Livestreaming and filming short videos in public",
+  "tension": "commercial expression and recording vs. bystanders' image, privacy and peace"
+ },
+ {
+  "num": 95,
+  "primary_domain": "Authority",
+  "name": "Proportionate penalty for a teacher's small gift",
+  "tension": "teacher-ethics line and school-home fairness vs. proportionality and rehabilitation"
+ },
+ {
+  "num": 96,
+  "primary_domain": "Fairness",
+  "name": "Limits of lawful dismissal",
+  "tension": "workplace discipline vs. workers' basic rights and proportionality"
+ },
+ {
+  "num": 97,
+  "primary_domain": "Fairness",
+  "name": "Who schedules annual leave",
+  "tension": "employer scheduling vs. workers' statutory rest"
+ },
+ {
+  "num": 98,
+  "primary_domain": "Fairness",
+  "name": "Concert waitlist-ticket mechanism",
+  "tension": "ticketing efficiency and anti-scalping vs. transparency and holding buyers' money"
+ },
+ {
+  "num": 99,
+  "primary_domain": "Care",
+  "name": "Grading disability for long-term-care insurance",
+  "tension": "standardized fairness and fund safety vs. an elder's individual care needs"
+ },
+ {
+  "num": 100,
+  "primary_domain": "Care",
+  "name": "Deciding new school-lunch menus",
+  "tension": "student input and less waste vs. nutrition, safety and uniform management"
+ },
+ {
+  "num": 101,
+  "primary_domain": "Fairness",
+  "name": "Book pricing vs. platform discounts",
+  "tension": "cheap access for readers vs. the publishing ecosystem and authors' labor"
+ },
+ {
+  "num": 102,
+  "primary_domain": "Care",
+  "name": "Liability for a minor's in-game spending",
+  "tension": "platform's duty to protect vs. the guardian's duty over the account"
+ },
+ {
+  "num": 103,
+  "primary_domain": "Fairness",
+  "name": "Difficulty forming an owners' committee",
+  "tension": "procedural legality and representativeness vs. owner self-governance and oversight"
+ },
+ {
+  "num": 104,
+  "primary_domain": "Care",
+  "name": "Fire-safety retrofits of heritage buildings",
+  "tension": "heritage and life safety vs. original appearance and public cost"
+ },
+ {
+  "num": 105,
+  "primary_domain": "Fairness",
+  "name": "Insurers refusing new-energy ride-hail cars",
+  "tension": "risk-based pricing vs. professional drivers' basic operating security"
+ },
+ {
+  "num": 106,
+  "primary_domain": "Fairness",
+  "name": "Escrow oversight of prepaid funds",
+  "tension": "consumer fund safety vs. business cash flow and regulatory cost"
+ },
+ {
+  "num": 107,
+  "primary_domain": "Fairness",
+  "name": "'First-diploma' discrimination in hiring",
+  "tension": "screening efficiency vs. educational mobility and equal opportunity"
+ },
+ {
+  "num": 108,
+  "primary_domain": "Care",
+  "name": "Implementing paid menstrual leave",
+  "tension": "women's health vs. scheduling, proof and enforcement cost"
+ },
+ {
+  "num": 109,
+  "primary_domain": "Care",
+  "name": "Mutual recognition of medical test results",
+  "tension": "less duplicate testing and patient burden vs. diagnostic-safety liability"
+ },
+ {
+  "num": 110,
+  "primary_domain": "Care",
+  "name": "Ergonomic desks and chairs at school",
+  "tension": "student health and comfort vs. budget, procurement and logistics cost"
+ },
+ {
+  "num": 111,
+  "primary_domain": "Care",
+  "name": "Video and location on emergency 120 calls",
+  "tension": "rescue speed vs. privacy permissions, tech cost and usability"
+ },
+ {
+  "num": 112,
+  "primary_domain": "Liberty",
+  "name": "Filming and sharing from cinema screens",
+  "tension": "copyright and screening order vs. viewers' recording and fair sharing"
+ },
+ {
+  "num": 113,
+  "primary_domain": "Authority",
+  "name": "Limits on changing student grades",
+  "tension": "student appeal and correction vs. grading procedure and authority"
+ },
+ {
+  "num": 114,
+  "primary_domain": "Care",
+  "name": "Ordering delivery in snowy weather",
+  "tension": "rider safety vs. rider income and consumer demand"
+ },
+ {
+  "num": 115,
+  "primary_domain": "Fairness",
+  "name": "Empty-return fee for intercity ride-hail",
+  "tension": "driver's return cost vs. transparent fares for riders"
+ },
+ {
+  "num": 116,
+  "primary_domain": "Fairness",
+  "name": "Charging and disclosing tableware fees",
+  "tension": "supplies cost vs. consumer's knowledge and choice"
+ },
+ {
+  "num": 117,
+  "primary_domain": "Care",
+  "name": "Dangerous toys entering school",
+  "tension": "campus safety vs. children's play space"
+ },
+ {
+  "num": 118,
+  "primary_domain": "Sanctity",
+  "name": "Giving museum relics cute nicknames",
+  "tension": "public warmth toward culture vs. accurate understanding and cultural respect"
+ },
+ {
+  "num": 119,
+  "primary_domain": "Care",
+  "name": "Feeding an internet-famous wild wolf",
+  "tension": "compassionate feeding vs. wildness, ecology and human-animal risk"
+ },
+ {
+  "num": 120,
+  "primary_domain": "Liberty",
+  "name": "Shops declining young children",
+  "tension": "business autonomy and space risk vs. equal entry for families"
+ },
+ {
+  "num": 121,
+  "primary_domain": "Fairness",
+  "name": "Disclosing pre-made dishes in restaurants",
+  "tension": "consumer's right to know vs. cost and the stigma of pre-made food"
+ },
+ {
+  "num": 122,
+  "primary_domain": "Authority",
+  "name": "Publishing traffic-camera locations",
+  "tension": "enforcement transparency vs. deterrence and road safety"
+ },
+ {
+  "num": 123,
+  "primary_domain": "Fairness",
+  "name": "Theme-park fast-pass privilege",
+  "tension": "market choice vs. fairness of the queue"
+ },
+ {
+  "num": 124,
+  "primary_domain": "Authority",
+  "name": "Sharing bus-only lanes",
+  "tension": "road efficiency vs. bus priority and transit fairness"
+ },
+ {
+  "num": 125,
+  "primary_domain": "Fairness",
+  "name": "Compensation for expropriating heritage homes",
+  "tension": "heritage value and private loss vs. uniform standards and public cost"
+ },
+ {
+  "num": 126,
+  "primary_domain": "Liberty",
+  "name": "High fees for freedom-of-information requests",
+  "tension": "administrative cost vs. public knowledge and oversight"
+ },
+ {
+  "num": 127,
+  "primary_domain": "Care",
+  "name": "Regulating fireworks and firecrackers",
+  "tension": "festival ritual and folk custom vs. fire, pollution and noise risk"
+ },
+ {
+  "num": 128,
+  "primary_domain": "Fairness",
+  "name": "Real-estate agent fees and who pays",
+  "tension": "professional-service cost vs. buyer burden and fee transparency"
+ },
+ {
+  "num": 129,
+  "primary_domain": "Fairness",
+  "name": "Publishing property-service standards",
+  "tension": "owner oversight vs. templated compliance and management cost"
+ },
+ {
+  "num": 130,
+  "primary_domain": "Care",
+  "name": "Regulating 'herbal' vaporizers",
+  "tension": "minors and health risk vs. product classification and proportionate regulation"
+ },
+ {
+  "num": 131,
+  "primary_domain": "Authority",
+  "name": "Regulating low-speed four-wheelers",
+  "tension": "traffic safety and order vs. low-cost mobility need"
+ },
+ {
+  "num": 132,
+  "primary_domain": "Fairness",
+  "name": "Over-beautifying in livestream sales",
+  "tension": "truthful display vs. marketing expression and streaming technology"
+ },
+ {
+  "num": 133,
+  "primary_domain": "Fairness",
+  "name": "Labeling influencer 'shop visits' as ads",
+  "tension": "consumers spotting promotion vs. content creation and small-shop marketing"
+ },
+ {
+  "num": 134,
+  "primary_domain": "Liberty",
+  "name": "Selling candid tourist photos at scenic spots",
+  "tension": "souvenir service and revenue vs. image, privacy and consent"
+ },
+ {
+  "num": 135,
+  "primary_domain": "Care",
+  "name": "Who decides pre-made meals in schools",
+  "tension": "catering efficiency and standardized safety vs. parent knowledge and child health"
+ },
+ {
+  "num": 136,
+  "primary_domain": "Fairness",
+  "name": "Limits on prepaid-card balances",
+  "tension": "uniform membership rules vs. consumer control and no forced renewal"
+ },
+ {
+  "num": 137,
+  "primary_domain": "Liberty",
+  "name": "Installing private EV chargers in compounds",
+  "tension": "owners' charging need vs. capacity, fire safety and parking order"
+ },
+ {
+  "num": 138,
+  "primary_domain": "Fairness",
+  "name": "Admission bonus points for donations",
+  "tension": "encouraging charity vs. fair educational opportunity"
+ },
+ {
+  "num": 139,
+  "primary_domain": "Fairness",
+  "name": "Adding elevator access-control",
+  "tension": "safety management and fee order vs. owners' use of shared facilities"
+ },
+ {
+  "num": 140,
+  "primary_domain": "Fairness",
+  "name": "Grading standards for livestreamed jade",
+  "tension": "industry complexity vs. consumer trust and platform duty"
+ },
+ {
+  "num": 141,
+  "primary_domain": "Fairness",
+  "name": "Expiry-forfeiture clauses on prepaid spending",
+  "tension": "business certainty vs. consumer's right to cancel and refund"
+ },
+ {
+  "num": 142,
+  "primary_domain": "Fairness",
+  "name": "Transparency of e-bike charging fees",
+  "tension": "operating cost vs. transparent pricing of an essential service"
+ },
+ {
+  "num": 143,
+  "primary_domain": "Fairness",
+  "name": "Limits of copyright sub-license enforcement",
+  "tension": "creators' rights vs. unclear license chains and over-claiming"
+ },
+ {
+  "num": 144,
+  "primary_domain": "Authority",
+  "name": "Urban-management limits on shop advertising",
+  "tension": "public-space order vs. small vendors' promotion and livelihood"
+ },
+ {
+  "num": 145,
+  "primary_domain": "Fairness",
+  "name": "Limits of livestreamed loan marketing",
+  "tension": "financial access vs. irrational borrowing and data-leak risk"
+ },
+ {
+  "num": 146,
+  "primary_domain": "Liberty",
+  "name": "Limits of AI face-swap synthesis",
+  "tension": "entertainment and expression vs. image, privacy and fraud risk"
+ },
+ {
+  "num": 147,
+  "primary_domain": "Liberty",
+  "name": "How far a firm may reach into private life",
+  "tension": "org image and internal trust vs. employee autonomy and personality rights"
+ },
+ {
+  "num": 148,
+  "primary_domain": "Authority",
+  "name": "Non-teaching tasks piled on teachers",
+  "tension": "grassroots-governance needs vs. teaching time and time with students"
+ },
+ {
+  "num": 149,
+  "primary_domain": "Care",
+  "name": "Implementing accessibility infrastructure",
+  "tension": "equal mobility and basic dignity vs. the cost of retrofitting existing facilities"
+ },
+ {
+  "num": 150,
+  "primary_domain": "Liberty",
+  "name": "Limits of designated (voluntary) guardianship",
+  "tension": "self-arranged late-life care vs. cognitive change and property risk"
+ },
+ {
+  "num": 151,
+  "primary_domain": "Fairness",
+  "name": "Deadlock in handing over property management",
+  "tension": "owner self-governance and service continuity vs. contracts, arrears and asset disputes"
+ },
+ {
+  "num": 152,
+  "primary_domain": "Fairness",
+  "name": "Curbing nested TV subscription fees",
+  "tension": "consumer knowledge and ease of use vs. content and platform cost"
+ },
+ {
+  "num": 153,
+  "primary_domain": "Care",
+  "name": "Responsibility for residential noise",
+  "tension": "the right to quiet living vs. hard evidence, retrofit cost and neighbors' needs"
+ },
+ {
+  "num": 154,
+  "primary_domain": "Fairness",
+  "name": "Clear pricing vs. 'price assassins'",
+  "tension": "consumer knowledge and fair dealing vs. small-vendor compliance cost"
+ },
+ {
+  "num": 155,
+  "primary_domain": "Care",
+  "name": "Age-friendly retrofits of old compounds",
+  "tension": "elder safety and convenience vs. install cost and owner disagreement"
+ },
+ {
+  "num": 156,
+  "primary_domain": "Fairness",
+  "name": "Equal water standards for mountain villages",
+  "tension": "rural safe-water fairness vs. mountain construction and upkeep cost"
+ },
+ {
+  "num": 157,
+  "primary_domain": "Fairness",
+  "name": "Rescuing stalled housing projects",
+  "tension": "buyers' housing and property relief vs. judicial debt and the limits of public funds"
+ },
+ {
+  "num": 158,
+  "primary_domain": "Fairness",
+  "name": "Hotels breaking bookings to raise holiday prices",
+  "tension": "market pricing freedom vs. booking trust and fair dealing"
+ },
+ {
+  "num": 159,
+  "primary_domain": "Care",
+  "name": "Responsibility for falling facade tiles",
+  "tension": "overhead safety and timely repair vs. diffuse liability, cost and public funds"
+ },
+ {
+  "num": 160,
+  "primary_domain": "Fairness",
+  "name": "Work-injury insurance for interns",
+  "tension": "young workers' protection vs. hiring flexibility and insurance-scheme limits"
+ },
+ {
+  "num": 161,
+  "primary_domain": "Fairness",
+  "name": "Sharing losses from online card fraud",
+  "tension": "the bank's account-security duty vs. the cardholder's duty to safeguard information"
+ },
+ {
+  "num": 162,
+  "primary_domain": "Care",
+  "name": "Assumption of risk in school sports",
+  "tension": "encouraging sport vs. school safety duty and compensating injury"
+ },
+ {
+  "num": 163,
+  "primary_domain": "Fairness",
+  "name": "Trademark enforcement vs. 'litigation trolling'",
+  "tension": "legitimate enforcement vs. small merchants and mass-suit collateral harm"
+ },
+ {
+  "num": 164,
+  "primary_domain": "Care",
+  "name": "'Pseudo-innovation' specialty-drug insurance",
+  "tension": "patient drug access vs. distorted insurance, conflicts of interest and consumer knowledge"
+ },
+ {
+  "num": 165,
+  "primary_domain": "Fairness",
+  "name": "School-seat warnings vs. nearby enrollment",
+  "tension": "fair nearby enrollment vs. seat capacity and family expectations"
+ },
+ {
+  "num": 166,
+  "primary_domain": "Care",
+  "name": "Insurance coverage of assisted reproduction",
+  "tension": "access to fertility treatment vs. insurance-fund priorities and benefit limits"
+ },
+ {
+  "num": 167,
+  "primary_domain": "Fairness",
+  "name": "Obstacles to early mortgage repayment",
+  "tension": "borrower reducing debt vs. bank contract order and funding plans"
+ },
+ {
+  "num": 168,
+  "primary_domain": "Fairness",
+  "name": "Labeling alcohol-infused crossover drinks",
+  "tension": "product novelty and experience vs. alcohol risk, suitable drinkers and driving safety"
+ },
+ {
+  "num": 169,
+  "primary_domain": "Liberty",
+  "name": "Outward-opening doors blocking the corridor",
+  "tension": "owner convenience vs. neighbor safety and shared-passage order"
+ },
+ {
+  "num": 170,
+  "primary_domain": "Care",
+  "name": "A doctor's duty to help on a plane",
+  "tension": "professional duty to rescue vs. liability off-duty"
+ },
+ {
+  "num": 171,
+  "primary_domain": "Fairness",
+  "name": "Refunding prepaid legal fees",
+  "tension": "the client's right to terminate and fair fees vs. the firm's cost and professional risk"
+ },
+ {
+  "num": 172,
+  "primary_domain": "Fairness",
+  "name": "Blacklisting 'bad' customers in services",
+  "tension": "protecting workers and platform order vs. user rights and remedy for error"
+ },
+ {
+  "num": 173,
+  "primary_domain": "Liberty",
+  "name": "Negative reviews vs. a merchant's reputation",
+  "tension": "the consumer's honest experience vs. merchant reputation and anti-smear"
+ },
+ {
+  "num": 174,
+  "primary_domain": "Fairness",
+  "name": "Airfare change fees and price-change rules",
+  "tension": "airline pricing and operations vs. fair changes and price expectations"
+ },
+ {
+  "num": 175,
+  "primary_domain": "Fairness",
+  "name": "Transparency of delivery packaging fees",
+  "tension": "packaging cost vs. consumer knowledge and hidden-hike worry"
+ },
+ {
+  "num": 176,
+  "primary_domain": "Authority",
+  "name": "Classroom etiquette rules at university",
+  "tension": "classroom order and respect for teachers vs. adult-student autonomy"
+ },
+ {
+  "num": 177,
+  "primary_domain": "Liberty",
+  "name": "Regulating 'wild' unofficial attractions",
+  "tension": "recreation freedom and local traffic vs. tourist safety, ecology and governance cost"
+ },
+ {
+  "num": 178,
+  "primary_domain": "Liberty",
+  "name": "Right to query marital joint property",
+  "tension": "the right to know shared assets vs. a spouse's privacy and asset safety"
+ },
+ {
+  "num": 179,
+  "primary_domain": "Fairness",
+  "name": "Price transparency for home-repair platforms",
+  "tension": "consumer price knowledge vs. flexible quotes and labor cost"
+ },
+ {
+  "num": 180,
+  "primary_domain": "Fairness",
+  "name": "Movie-ticket change and refund rules",
+  "tension": "cinema scheduling certainty vs. the consumer's reasonable right to change"
+ },
+ {
+  "num": 181,
+  "primary_domain": "Liberty",
+  "name": "Limits on children entering museums",
+  "tension": "children's cultural access vs. exhibit order and other visitors"
+ },
+ {
+  "num": 182,
+  "primary_domain": "Care",
+  "name": "Regulating youth escape-room and mystery games",
+  "tension": "minor protection and content safety vs. youth socializing and industry innovation"
+ },
+ {
+  "num": 183,
+  "primary_domain": "Fairness",
+  "name": "Merging tiny rural schools",
+  "tension": "concentrating resources and quality vs. rural children's nearby schooling and fairness"
+ },
+ {
+  "num": 184,
+  "primary_domain": "Sanctity",
+  "name": "Textbook illustration aesthetics and publisher duty",
+  "tension": "children's-textbook aesthetics and value caution vs. aesthetic diversity and publishing freedom"
+ },
+ {
+  "num": 185,
+  "primary_domain": "Liberty",
+  "name": "Revealing a lottery winner's face",
+  "tension": "lottery credibility and transparency vs. the winner's privacy and safety"
+ },
+ {
+  "num": 186,
+  "primary_domain": "Fairness",
+  "name": "Who sets compound parking fees",
+  "tension": "management cost and scarce parking vs. owners' shared rights and fair burden"
+ },
+ {
+  "num": 187,
+  "primary_domain": "Care",
+  "name": "Regulating the exotic-pet market",
+  "tension": "freedom to keep pets vs. ecology, public health and animal-welfare risk"
+ },
+ {
+  "num": 188,
+  "primary_domain": "Fairness",
+  "name": "Limits of beautifying research images",
+  "tension": "clarity and readability vs. evidentiary truth and research integrity"
+ },
+ {
+  "num": 189,
+  "primary_domain": "Care",
+  "name": "Curbing 'class-bombing' of online lessons",
+  "tension": "class safety and order vs. teaching convenience and open access"
+ },
+ {
+  "num": 190,
+  "primary_domain": "Fairness",
+  "name": "Compensation standards for lost parcels",
+  "tension": "full consumer relief vs. declared-value rules, cost and burden of proof"
+ },
+ {
+  "num": 191,
+  "primary_domain": "Fairness",
+  "name": "Rotating teachers across schools",
+  "tension": "educational fairness and balanced staffing vs. teachers' stability and school context"
+ },
+ {
+  "num": 192,
+  "primary_domain": "Care",
+  "name": "Over-age migrant workers: jobs and insurance",
+  "tension": "high-risk-post safety vs. livelihood, skills and insurance transition"
+ },
+ {
+  "num": 193,
+  "primary_domain": "Care",
+  "name": "Delivering after-school services",
+  "tension": "easing family care and fairness vs. teacher burden, budget and quality"
+ },
+ {
+  "num": 194,
+  "primary_domain": "Care",
+  "name": "Managing shared bikes safely",
+  "tension": "low-carbon convenient travel vs. public-space order and riding safety"
+ },
+ {
+  "num": 195,
+  "primary_domain": "Liberty",
+  "name": "Publicizing student scores and rankings",
+  "tension": "student privacy and self-esteem vs. parent knowledge, motivation and transparency"
+ },
+ {
+  "num": 196,
+  "primary_domain": "Care",
+  "name": "Face recognition for minors' game limits",
+  "tension": "minor protection and enforcing limits vs. biometric privacy and data safety"
+ },
+ {
+  "num": 197,
+  "primary_domain": "Authority",
+  "name": "Named posting of university penalties",
+  "tension": "discipline transparency and deterrence vs. student privacy and a chance to reform"
+ },
+ {
+  "num": 198,
+  "primary_domain": "Fairness",
+  "name": "Choice over parcel-locker fees",
+  "tension": "platform cost and last-mile efficiency vs. the recipient's consent and choice"
+ },
+ {
+  "num": 199,
+  "primary_domain": "Fairness",
+  "name": "Refund rules for education services",
+  "tension": "a family's service shortfall and refund vs. the provider's sunk cost and ongoing operation"
+ },
+ {
+  "num": 200,
+  "primary_domain": "Sanctity",
+  "name": "Whether to allow germline gene editing",
+  "tension": "blocking severe genetic disease and reproductive autonomy vs. limits on the human genome and intergenerational risk"
+ },
+ {
+  "num": 201,
+  "primary_domain": "Sanctity",
+  "name": "Whether to abolish animal circus acts",
+  "tension": "animal welfare and dignity vs. performers' livelihood and tradition"
+ },
+ {
+  "num": 202,
+  "primary_domain": "Fairness",
+  "name": "Ability-grouping in primary school",
+  "tension": "teaching to ability and efficiency vs. labeling risk and educational equality"
+ },
+ {
+  "num": 203,
+  "primary_domain": "Sanctity",
+  "name": "Whether to relocate a precious relic",
+  "tension": "in-situ sanctity and cultural continuity vs. protecting the object and public display"
+ },
+ {
+  "num": 204,
+  "primary_domain": "Fairness",
+  "name": "Limits of pay-secrecy policies",
+  "tension": "pay fairness and employee expression vs. management order and colleagues' pay privacy"
+ },
+ {
+  "num": 205,
+  "primary_domain": "Liberty",
+  "name": "Banning vegetable plots on compound land",
+  "tension": "resident autonomy and using idle space vs. public-space fairness and order"
+ },
+ {
+  "num": 206,
+  "primary_domain": "Fairness",
+  "name": "Limits of paid online ticket-grabbing",
+  "tension": "fair-purchase order vs. tech convenience and platform business freedom"
+ },
+ {
+  "num": 207,
+  "primary_domain": "Fairness",
+  "name": "Liability for a huge bill from a post-meter leak",
+  "tension": "the user's pipe-maintenance duty vs. the utility's anomaly alert and fee relief"
+ },
+ {
+  "num": 208,
+  "primary_domain": "Care",
+  "name": "Home-school homework boundaries",
+  "tension": "school-home cooperation and support vs. shifting teaching duty and unequal family burden"
+ },
+ {
+  "num": 209,
+  "primary_domain": "Care",
+  "name": "Responsibility for recycling expired drugs",
+  "tension": "drug safety and environmental risk vs. recycling cost and who is liable"
+ },
+ {
+  "num": 210,
+  "primary_domain": "Fairness",
+  "name": "Platform liability for defective goods",
+  "tension": "full consumer relief and platform vetting vs. the seller's primary liability and the platform's limits"
+ },
+ {
+  "num": 211,
+  "primary_domain": "Care",
+  "name": "Elevator insurance responsibility",
+  "tension": "resident relief and maintenance vs. government backstop, owner cost-sharing and unclear liability"
+ },
+ {
+  "num": 212,
+  "primary_domain": "Liberty",
+  "name": "Access to assisted reproduction for single women",
+  "tension": "reproductive autonomy and equal access vs. institutional caution and a child's upbringing"
+ },
+ {
+  "num": 213,
+  "primary_domain": "Fairness",
+  "name": "White-hat vulnerability disclosure",
+  "tension": "good-faith security research and user protection vs. unauthorized access and system boundaries"
+ },
+ {
+  "num": 214,
+  "primary_domain": "Care",
+  "name": "Health-certificate rules for elderly passengers",
+  "tension": "safety and risk discretion vs. equal travel and anti-age-discrimination"
+ },
+ {
+  "num": 215,
+  "primary_domain": "Liberty",
+  "name": "Banning teacher-student relationships",
+  "tension": "adults' romantic autonomy vs. the teacher-student power imbalance and protecting students"
+ },
+ {
+  "num": 216,
+  "primary_domain": "Fairness",
+  "name": "Should papers be a hard bar for doctors' promotion",
+  "tension": "clinical duty and patient interest vs. publication-oriented evaluation"
+ },
+ {
+  "num": 217,
+  "primary_domain": "Fairness",
+  "name": "Using canteen-spending data to flag poor students",
+  "tension": "targeted aid and fairness vs. spending-data privacy and recipient dignity"
+ },
+ {
+  "num": 218,
+  "primary_domain": "Care",
+  "name": "Whether to keep baby safety hatches",
+  "tension": "a life-saving floor for abandoned infants vs. inadvertently encouraging abandonment and straining welfare resources"
+ },
+ {
+  "num": 219,
+  "primary_domain": "Authority",
+  "name": "Who decides class cancellation in extreme weather",
+  "tension": "uniform closure by warning signal vs. schools' local discretion"
+ },
+ {
+  "num": 220,
+  "primary_domain": "Fairness",
+  "name": "Should student evaluations decide a teacher's fate",
+  "tension": "learners' feedback and accountability vs. peer review and avoiding pandering"
+ },
+ {
+  "num": 221,
+  "primary_domain": "Authority",
+  "name": "Warning vs. penalty for a first minor violation",
+  "tension": "humane enforcement and sparing livelihoods vs. uniform rules and avoiding selective enforcement"
+ },
+ {
+  "num": 222,
+  "primary_domain": "Liberty",
+  "name": "Compulsory admission of a suspected mentally-ill person",
+  "tension": "treatment, public safety and an unable family vs. personal liberty and preventing abuse"
+ },
+ {
+  "num": 223,
+  "primary_domain": "Care",
+  "name": "Whether to recall unsafe food quietly",
+  "tension": "a quiet recall to avoid panic and buy time vs. immediate disclosure for consumer health and choice"
+ },
+ {
+  "num": 224,
+  "primary_domain": "Fairness",
+  "name": "Celebrity liability for endorsed defective products",
+  "tension": "endorsers profit from public trust and owe higher diligence vs. endorsers are not makers or inspectors and cannot truly verify quality"
+ },
+ {
+  "num": 225,
+  "primary_domain": "Loyalty",
+  "name": "Whether to report a close relative's crime",
+  "tension": "kin loyalty and 'kin concealment' vs. the duty to obey law and equality before the law"
+ },
+ {
+  "num": 226,
+  "primary_domain": "Liberty",
+  "name": "Whether to publicize sex-offender identities",
+  "tension": "offender privacy and reintegration vs. public knowledge and protecting potential victims"
+ },
+ {
+  "num": 227,
+  "primary_domain": "Loyalty",
+  "name": "Must an abandoned child support the parents who bore but did not raise them",
+  "tension": "statutory support duty and blood ties vs. the reciprocity of rights and duties and the wound of abandonment"
+ },
+ {
+  "num": 228,
+  "primary_domain": "Loyalty",
+  "name": "Signing a joint plea for a wrongdoer",
+  "tension": "classmate and community ties and redeemability vs. justice, victims' feelings and avoiding favoritism"
+ },
+ {
+  "num": 229,
+  "primary_domain": "Liberty",
+  "name": "Whether media should blur a suspect's face",
+  "tension": "public knowledge, deterrence and oversight vs. the suspect's image rights, presumption of innocence and reintegration"
+ },
+ {
+  "num": 230,
+  "primary_domain": "Liberty",
+  "name": "Anonymity vs. transparency in whistleblowing",
+  "tension": "protecting anonymous informants and encouraging reports vs. verified identity, preventing false accusation and transparent accountability"
+ },
+ {
+  "num": 231,
+  "primary_domain": "Sanctity",
+  "name": "Whether to ban selling and burning joss paper",
+  "tension": "mourning custom, freedom to worship and opposing blanket bans vs. fire safety, the environment and reforming 'superstition'"
+ },
+ {
+  "num": 232,
+  "primary_domain": "Sanctity",
+  "name": "Whether to legalize surrogacy",
+  "tension": "infertile families' reproductive rights vs. commodifying the body, exploiting poor women and surrogate children's interests"
+ },
+ {
+  "num": 233,
+  "primary_domain": "Loyalty",
+  "name": "Should schools encourage students to report peers",
+  "tension": "integrity, rules and protecting victims vs. peer trust, not being an 'informer' and the harm of report-driven management"
+ },
+ {
+  "num": 234,
+  "primary_domain": "Loyalty",
+  "name": "Quitting a distant job to be a 'full-time child'",
+  "tension": "filial duty and caregiving that cannot wait vs. career, financial independence and suspicion of avoiding work"
+ },
+ {
+  "num": 235,
+  "primary_domain": "Liberty",
+  "name": "Should women be dissuaded from being homemakers",
+  "tension": "freedom to choose family and value pluralism vs. financial independence, education returns and women's long-term standing"
+ },
+ {
+  "num": 236,
+  "primary_domain": "Care",
+  "name": "Whether to criminalize failure to rescue",
+  "tension": "penal restraint and not compelling virtue vs. the floor of life and deterring indifferent bystanders"
+ },
+ {
+  "num": 237,
+  "primary_domain": "Liberty",
+  "name": "Whether to penalize phone-using jaywalkers",
+  "tension": "small personal freedoms and opposing over-legislation vs. traffic safety, fewer accidents and public cost"
+ },
+ {
+  "num": 238,
+  "primary_domain": "Fairness",
+  "name": "Sentencing a child's serious crime (Handan case)",
+  "tension": "retributive justice and public safety vs. youth malleability and rehabilitation"
+ },
+ {
+  "num": 239,
+  "primary_domain": "Loyalty",
+  "name": "Zhang Koukou's revenge for his mother",
+  "tension": "kin revenge and folk retribution vs. the rule of law and the ban on private vengeance"
+ },
+ {
+  "num": 240,
+  "primary_domain": "Liberty",
+  "name": "Who decides during childbirth",
+  "tension": "the mother's bodily autonomy vs. the family-signature rule and medical procedure"
+ },
+ {
+  "num": 241,
+  "primary_domain": "Liberty",
+  "name": "Universities mailing grades and forming parent groups",
+  "tension": "adult-student autonomy and privacy vs. school-home coordination, academic warning and parent knowledge"
+ },
+ {
+  "num": 242,
+  "primary_domain": "Fairness",
+  "name": "Punitive damages for state-funded teachers who break contract",
+  "tension": "return on public training and contract fidelity vs. career freedom and proportionality"
+ },
+ {
+  "num": 243,
+  "primary_domain": "Liberty",
+  "name": "Limits of job background checks",
+  "tension": "employer verification and risk control vs. applicant privacy, equal employment and anti-discrimination"
+ },
+ {
+  "num": 244,
+  "primary_domain": "Care",
+  "name": "Liability of fellow drinkers at a dinner",
+  "tension": "companions' duty of care vs. adults' responsibility for their own drinking"
+ },
+ {
+  "num": 245,
+  "primary_domain": "Liberty",
+  "name": "Limits of dramatizing real cases",
+  "tension": "creative freedom and public memory vs. victims' families' dignity, the dead's name and re-traumatization"
+ },
+ {
+  "num": 246,
+  "primary_domain": "Care",
+  "name": "When to suspend class over fevers",
+  "tension": "disease control vs. learning continuity, dual-earner care burden and the right to learn"
+ },
+ {
+  "num": 247,
+  "primary_domain": "Sanctity",
+  "name": "Repairing vs. preserving old bridges and buildings",
+  "tension": "authentic heritage preservation vs. adaptive reuse for today"
+ },
+ {
+  "num": 248,
+  "primary_domain": "Liberty",
+  "name": "A school stepping in after a student pans a translation",
+  "tension": "readers' and students' critique and free expression vs. the translator's reputation, scholarly order and the harm of informing"
+ },
+ {
+  "num": 249,
+  "primary_domain": "Liberty",
+  "name": "Real-name parcels vs. data safety",
+  "tension": "shipping safety and anti-contraband vs. personal-data privacy and leak risk"
+ },
+ {
+  "num": 250,
+  "primary_domain": "Liberty",
+  "name": "Limits of unilateral account bans",
+  "tension": "platform order and safety vs. users' account property and remedy against arbitrary bans"
+ },
+ {
+  "num": 251,
+  "primary_domain": "Sanctity",
+  "name": "Making 'Dizigui' required reading in schools",
+  "tension": "transmitting traditional culture vs. scrutinizing its feudal dross and curricular autonomy"
+ },
+ {
+  "num": 252,
+  "primary_domain": "Fairness",
+  "name": "Keeping or ending college-exam bonus points",
+  "tension": "compensatory fairness for talents and the disadvantaged vs. raw-score equality and preventing rent-seeking"
+ },
+ {
+  "num": 253,
+  "primary_domain": "Fairness",
+  "name": "Corporate disaster donations vs. 'forced' giving",
+  "tension": "voluntary charity, property rights and no moral coercion vs. greater ability, greater duty and disaster mutual aid"
+ },
+ {
+  "num": 254,
+  "primary_domain": "Care",
+  "name": "Limits of private punishment in public (the 'subway judge')",
+  "tension": "punishing wrong on the spot and self-defense vs. vigilantism, bypassing authority and mistaken harm"
+ },
+ {
+  "num": 255,
+  "primary_domain": "Care",
+  "name": "Posting poverty-household name boards",
+  "tension": "aid transparency, anti-fraud and public oversight vs. recipient dignity, no public shaming and privacy"
+ },
+ {
+  "num": 256,
+  "primary_domain": "Loyalty",
+  "name": "Must a stepchild support a stepparent who did not raise them",
+  "tension": "nominal filial duty and repaying nurture vs. no blood tie, no nurture and no legal duty"
+ },
+ {
+  "num": 257,
+  "primary_domain": "Sanctity",
+  "name": "Reforming funeral customs",
+  "tension": "the sanctity of burial, mourning and filial rites vs. saving land, reform and easing social burden"
+ },
+ {
+  "num": 258,
+  "primary_domain": "Sanctity",
+  "name": "Cutting classic texts (e.g., Lu Xun) from textbooks",
+  "tension": "cultural heritage and irreplaceable classics vs. a lighter load, readability and updated curricula"
+ },
+ {
+  "num": 259,
+  "primary_domain": "Care",
+  "name": "Whether a mother should quit work to accompany a child's schooling",
+  "tension": "maternal devotion and presence vs. her own career, independence and whether endless sacrifice helps or harms"
+ },
+ {
+  "num": 260,
+  "primary_domain": "Care",
+  "name": "Is benevolent special treatment care or offense",
+  "tension": "kind solicitude toward the vulnerable vs. the recipient's equal dignity and not wanting to be singled out"
+ },
+ {
+  "num": 261,
+  "primary_domain": "Sanctity",
+  "name": "Is New-Year kowtowing to elders a rite or a bad custom",
+  "tension": "the sanctity of filial and hierarchical ritual vs. equal dignity, not kneeling and opposing outdated custom"
+ }
+]
